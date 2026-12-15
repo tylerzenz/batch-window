@@ -43,7 +43,7 @@ export function findingsPage(load) {
     <p>Hybrid combines Queue plan with decision trees learned from counterfactual replays of a previous policy. Imitation learned from an offline teacher. Pulse used a 125-setting parameter search. The new fixed control used a 322-setting grid. Only the two tree methods use machine learning.</p>
     <p>Each new 48-request suite contains 2,048 traces. Long traces contain 192 requests. The unseen families were withheld completely during development. Trace examples were selected after evaluation. The archive is a known regression set.</p></details>
     <details><summary>Model and limits</summary><p>The main experiment assumes one worker with fixed per-batch overhead and equal job sizes, deterministic times, integer arrivals, no cancellations and free scheduling decisions. Every request is served FIFO. The offline lower bound knows the entire trace. All online policies receive past data only.</p>
-    <p>The simulator has no measured service curve, network delays or actual inference. Synthetic results depend on the chosen traffic distributions and their weights. The token lab implements a different service model.</p></details>
+    <p>The original queue experiment uses a synthetic service curve. Its results depend on the chosen traffic distributions and their weights. The separate Calibration tab uses recorded CPU timings for a small transformer block.</p></details>
     </div>`;
   function experiment(wait) {
     document.querySelectorAll('[data-wait]').forEach(btn=>btn.classList.toggle('active',+btn.dataset.wait===wait));

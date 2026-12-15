@@ -1,0 +1,171 @@
+{
+  "rules": {
+    "strict": {
+      "order": "short",
+      "scope": "all",
+      "reserve": 0,
+      "cap": 256
+    },
+    "reserve": {
+      "order": "short",
+      "scope": "all",
+      "reserve": 125,
+      "cap": 256
+    }
+  },
+  "data": {
+    "primary": {
+      "strict": {
+        "n": 20480,
+        "good": 11955,
+        "share": 0.583740234375,
+        "slow": 8525,
+        "stalled": 0,
+        "long": 4851,
+        "longGood": 1692,
+        "shortGood": 10263,
+        "tokens": 932141,
+        "missedGaps": 0,
+        "duration": 304837450,
+        "calls": 255168,
+        "queueUs": 37590.22177734375,
+        "meanPeakQueue": 7.46875,
+        "meanFirst": 45.8333919921875,
+        "p95First": 104.3496375,
+        "p95Gap": 1.797221875,
+        "p95End": 203.4665328125,
+        "throughput": 3057.8296728305527,
+        "goodput": 39.21762237546601
+      },
+      "reserve": {
+        "n": 20480,
+        "good": 11678,
+        "share": 0.57021484375,
+        "slow": 8802,
+        "stalled": 0,
+        "long": 4851,
+        "longGood": 1550,
+        "shortGood": 10128,
+        "tokens": 932141,
+        "missedGaps": 0,
+        "duration": 306931248,
+        "calls": 257948,
+        "queueUs": 38697.45981445313,
+        "meanPeakQueue": 7.6,
+        "meanFirst": 47.6597943359375,
+        "p95First": 108.25946562499999,
+        "p95Gap": 1.6735140625,
+        "p95End": 205.67312812499998,
+        "throughput": 3036.9700252872267,
+        "goodput": 38.047608629278436
+      },
+      "strictMinusAdaptive": {
+        "points": -0.0537109375,
+        "interval": [
+          -0.0927734375,
+          -0.0146484375
+        ]
+      }
+    },
+    "shift": {
+      "strict": {
+        "n": 10240,
+        "good": 1973,
+        "share": 0.19267578125,
+        "slow": 8267,
+        "stalled": 0,
+        "long": 2502,
+        "longGood": 304,
+        "shortGood": 1669,
+        "tokens": 519354,
+        "missedGaps": 0,
+        "duration": 159921859,
+        "calls": 126380,
+        "queueUs": 119992.78955078125,
+        "meanPeakQueue": 18.834375,
+        "meanFirst": 129.24406044921875,
+        "p95First": 263.562796875,
+        "p95Gap": 1.798203125,
+        "p95End": 337.902309375,
+        "throughput": 3247.548541816288,
+        "goodput": 12.337275293929643
+      },
+      "reserve": {
+        "n": 10240,
+        "good": 1946,
+        "share": 0.1900390625,
+        "slow": 8294,
+        "stalled": 0,
+        "long": 2502,
+        "longGood": 284,
+        "shortGood": 1662,
+        "tokens": 519354,
+        "missedGaps": 0,
+        "duration": 161713979,
+        "calls": 128746,
+        "queueUs": 121949.07744140625,
+        "meanPeakQueue": 18.896875,
+        "meanFirst": 131.97487968750002,
+        "p95First": 268.881525,
+        "p95Gap": 1.67366875,
+        "p95End": 342.57310625,
+        "throughput": 3211.5590947149967,
+        "goodput": 12.033591728022474
+      },
+      "strictMinusAdaptive": {
+        "points": -0.029296875,
+        "interval": [
+          -0.078125,
+          0.009765625
+        ]
+      }
+    }
+  },
+  "misspec": {
+    "strict": {
+      "n": 4096,
+      "good": 483,
+      "share": 0.117919921875,
+      "slow": 1835,
+      "stalled": 3211,
+      "long": 1012,
+      "longGood": 85,
+      "shortGood": 398,
+      "tokens": 189095,
+      "missedGaps": 38877,
+      "duration": 62562727,
+      "calls": 51034,
+      "queueUs": 48211.053955078125,
+      "meanPeakQueue": 8.4453125,
+      "meanFirst": 56.93280346679688,
+      "p95First": 122.67371875,
+      "p95Gap": 1.8794140625,
+      "p95End": 222.5445078125,
+      "throughput": 3022.486535793109,
+      "goodput": 7.720251708337458
+    },
+    "reserve": {
+      "n": 4096,
+      "good": 2179,
+      "share": 0.531982421875,
+      "slow": 1917,
+      "stalled": 0,
+      "long": 1012,
+      "longGood": 280,
+      "shortGood": 1899,
+      "tokens": 189095,
+      "missedGaps": 0,
+      "duration": 63007279,
+      "calls": 51618,
+      "queueUs": 49432.876708984375,
+      "meanPeakQueue": 8.5234375,
+      "meanFirst": 58.881025146484376,
+      "p95First": 126.6578203125,
+      "p95Gap": 1.742390625,
+      "p95End": 224.95759375,
+      "throughput": 3001.1611832975677,
+      "goodput": 34.5833058431233
+    }
+  },
+  "runs": 24192
+}

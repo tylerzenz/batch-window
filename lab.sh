@@ -11,6 +11,13 @@ case "${1:-test}" in
   test) node --test tests/*.test.mjs ;;
   build) node build.mjs ;;
   audit) python3 -B research/audit.py ;;
+  streams) node research/stream/reproduce.mjs ;;
+  drift) node research/drift/reproduce.mjs ;;
+  calibration) node research/calibration/reproduce.mjs ;;
+  memory) node research/memory/reproduce.mjs ;;
+  transfer) python3 -B research/transfer/capture.py ;;
+  collect) node research/calibration/reproduce.mjs --collect ;;
+  profile) node research/stream/profile.mjs ;;
   benchmark)
     node research/benchmark.mjs
     node research/failures.mjs
@@ -19,5 +26,5 @@ case "${1:-test}" in
     node build.mjs ;;
   verify) node research/verify.mjs ;;
   ui) sh tests/ui.sh ;;
-  *) echo "Usage: sh lab.sh [test|build|audit|benchmark|verify|ui]" >&2; exit 2 ;;
+  *) echo "Usage: sh lab.sh [test|build|audit|benchmark|streams|drift|calibration|memory|transfer|collect|profile|verify|ui]" >&2; exit 2 ;;
 esac

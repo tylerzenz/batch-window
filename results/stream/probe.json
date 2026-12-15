@@ -1,0 +1,136 @@
+{
+  "out": {
+    "primary": {
+      "totals": {
+        "previous": {
+          "n": 28672,
+          "good": 16864,
+          "stalled": 0,
+          "release9": 0,
+          "release10": 0
+        },
+        "constant": {
+          "n": 28672,
+          "good": 16932,
+          "stalled": 0,
+          "release9": 0,
+          "release10": 0
+        },
+        "interval_exact": {
+          "n": 28672,
+          "good": 17069,
+          "stalled": 0,
+          "release9": 397,
+          "release10": 0
+        },
+        "midpoint_exact": {
+          "n": 28672,
+          "good": 17109,
+          "stalled": 0,
+          "release9": 512,
+          "release10": 0
+        },
+        "interval_bounded": {
+          "n": 28672,
+          "good": 17081,
+          "stalled": 0,
+          "release9": 409,
+          "release10": 0
+        },
+        "midpoint_bounded": {
+          "n": 28672,
+          "good": 16437,
+          "stalled": 996,
+          "release9": 455,
+          "release10": 48
+        },
+        "interval_biased": {
+          "n": 28672,
+          "good": 12017,
+          "stalled": 8604,
+          "release9": 508,
+          "release10": 398
+        },
+        "midpoint_biased": {
+          "n": 28672,
+          "good": 13231,
+          "stalled": 6281,
+          "release9": 512,
+          "release10": 294
+        }
+      },
+      "points": 0.5196707589285714,
+      "interval": [
+        0.42201450892857145,
+        0.6243024553571429
+      ]
+    },
+    "shift": {
+      "totals": {
+        "previous": {
+          "n": 14336,
+          "good": 3056,
+          "stalled": 0,
+          "release9": 0,
+          "release10": 0
+        },
+        "constant": {
+          "n": 14336,
+          "good": 3060,
+          "stalled": 0,
+          "release9": 0,
+          "release10": 0
+        },
+        "interval_exact": {
+          "n": 14336,
+          "good": 3091,
+          "stalled": 0,
+          "release9": 217,
+          "release10": 0
+        },
+        "midpoint_exact": {
+          "n": 14336,
+          "good": 3093,
+          "stalled": 0,
+          "release9": 256,
+          "release10": 0
+        },
+        "interval_bounded": {
+          "n": 14336,
+          "good": 3091,
+          "stalled": 0,
+          "release9": 219,
+          "release10": 0
+        },
+        "midpoint_bounded": {
+          "n": 14336,
+          "good": 2919,
+          "stalled": 560,
+          "release9": 243,
+          "release10": 22
+        },
+        "interval_biased": {
+          "n": 14336,
+          "good": 2002,
+          "stalled": 4622,
+          "release9": 256,
+          "release10": 191
+        },
+        "midpoint_biased": {
+          "n": 14336,
+          "good": 2283,
+          "stalled": 3080,
+          "release9": 256,
+          "release10": 124
+        }
+      },
+      "points": 0.21623883928571427,
+      "interval": [
+        0.13950892857142858,
+        0.29296875
+      ]
+    }
+  },
+  "runs": 12288,
+  "unique": 768
+}

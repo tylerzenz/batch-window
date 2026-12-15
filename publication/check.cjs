@@ -32,9 +32,26 @@ process.env.TMPDIR=out;
      assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'Overflow at '+width);
      if (width===390||width===768) await screenshot(width);
    }
-   for(const [hash,selector] of [['bench','#board'],['tokens','#gpuTracks'],['findings','#futures'],['loss','#verdict'],['burst','#verdict']]) {
+   for(const [hash,selector] of [['memory','#mMap button'],['calibration','#cChart svg'],['drift','#dChart svg'],['decisions','#sChart svg'],['bench','#board'],['tokens','#gpuTracks'],['findings','#futures'],['loss','#verdict'],['burst','#verdict']]) {
      await page.click('a[href="lab.html#'+hash+'"]');
      await page.waitForSelector(selector);
+     if(hash==='memory') assert.match(await page.locator('#mStory').innerText(),/11\.11 ms/);
+     if(hash==='calibration') assert.match(await page.locator('#cFocus').innerText(),/5 late gaps/);
+     if(hash==='drift'){
+       assert.match(await page.locator('#dFinding').innerText(),/31 more/);
+       await page.fill('#dCap','0');
+       assert.match(await page.locator('#dFinding').innerText(),/126 → 0/);
+     }
+     if(hash==='tokens'){
+       await page.selectOption('#tokenSource','azure');
+       await page.selectOption('#traceChoice','all');
+       assert.equal(await page.locator('#tokenCount').innerText(),'1,536 requests');
+     }
+     if(hash==='decisions'){
+       assert.match(await page.locator('#sFinding').innerText(),/4 more passes/);
+       await page.click('#sMore');
+       assert.match(await page.locator('#sFinding').innerText(),/Equal pass/);
+     }
      if(hash==='burst'||hash==='loss') assert.equal(await page.inputValue('#seed'),hash==='burst'?'300634':'300229');
      await page.click('.brand');
      await page.waitForSelector('#lanes');
@@ -42,6 +59,6 @@ process.env.TMPDIR=out;
    await page.click('a[href^="original/"]');
    await page.waitForSelector('#graph svg');
    assert.deepEqual(errors,[]);
-   console.log('Passed both outcomes, playback, all five lab links, return links, original, eight widths and offline checks.');
+   console.log('Passed both outcomes, playback, nine lab links, memory, drift, Azure, decision edit, return links, original, eight widths and offline checks.');
  } finally {await browser.close();}
 })().catch(e=>{console.error(e);process.exitCode=1;});

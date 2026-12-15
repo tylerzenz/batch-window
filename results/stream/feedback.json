@@ -1,0 +1,117 @@
+{
+  "out": {
+    "persistent": {
+      "totals": {
+        "zero": {
+          "good": 7523,
+          "slow": 6502,
+          "stalled": 6755,
+          "upStalls": 1503,
+          "n": 18432
+        },
+        "buffer": {
+          "good": 11670,
+          "slow": 6762,
+          "stalled": 0,
+          "upStalls": 0,
+          "n": 18432
+        },
+        "last": {
+          "good": 10850,
+          "slow": 6632,
+          "stalled": 1503,
+          "upStalls": 1503,
+          "n": 18432
+        },
+        "peak": {
+          "good": 11033,
+          "slow": 6669,
+          "stalled": 1173,
+          "upStalls": 1173,
+          "n": 18432
+        }
+      },
+      "points": -4.448784722222222,
+      "interval": [
+        -5.37109375,
+        -3.4830729166666665
+      ]
+    },
+    "constant": {
+      "totals": {
+        "zero": {
+          "good": 8416,
+          "slow": 6482,
+          "stalled": 5367,
+          "upStalls": 0,
+          "n": 18432
+        },
+        "buffer": {
+          "good": 11663,
+          "slow": 6769,
+          "stalled": 0,
+          "upStalls": 0,
+          "n": 18432
+        },
+        "last": {
+          "good": 11828,
+          "slow": 6604,
+          "stalled": 0,
+          "upStalls": 0,
+          "n": 18432
+        },
+        "peak": {
+          "good": 11828,
+          "slow": 6604,
+          "stalled": 0,
+          "upStalls": 0,
+          "n": 18432
+        }
+      },
+      "points": 0.8951822916666666,
+      "interval": [
+        0.6890190972222222,
+        1.1176215277777777
+      ]
+    },
+    "shock": {
+      "totals": {
+        "zero": {
+          "good": 11050,
+          "slow": 6260,
+          "stalled": 1713,
+          "upStalls": 1713,
+          "n": 18432
+        },
+        "buffer": {
+          "good": 11887,
+          "slow": 6545,
+          "stalled": 0,
+          "upStalls": 0,
+          "n": 18432
+        },
+        "last": {
+          "good": 10991,
+          "slow": 6319,
+          "stalled": 1713,
+          "upStalls": 1713,
+          "n": 18432
+        },
+        "peak": {
+          "good": 10936,
+          "slow": 6374,
+          "stalled": 1713,
+          "upStalls": 1713,
+          "n": 18432
+        }
+      },
+      "points": -4.861111111111111,
+      "interval": [
+        -5.387369791666667,
+        -4.313151041666667
+      ]
+    }
+  },
+  "windows": 2304,
+  "runs": 9216
+}

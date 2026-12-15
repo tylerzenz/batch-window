@@ -3,6 +3,8 @@ export const fmt=x=>x.toLocaleString('en-US',{maximumFractionDigits:1});
 export const percent=(x,d=1)=>(100*x).toFixed(d)+'%';
 export const palette=['#a69bff','#c0f475'];
 const paths={
+  scope:'M12 2v5m0 10v5M2 12h5m10 0h5M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M14 12a2 2 0 1 1-4 0 2 2 0 1 1 4 0',
+  fork:'M12 21v-5c0-6-7-5-7-10V3m0 0L2 6m3-3 3 3m4 10c0-6 7-5 7-10V3m0 0-3 3m3-3 3 3',
   activity:'M2 12h5l3-9 4 18 3-9h5',
   chart:'M4 20v-6m7 6V4m7 16V9',
   cpu:'M7 3v2m5-2v2m5-2v2M7 19v2m5-2v2m5-2v2M3 7h2m-2 5h2m-2 5h2M19 7h2m-2 5h2m-2 5h2M5 5h14v14H5zM9 9h6v6H9z',

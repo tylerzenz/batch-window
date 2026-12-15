@@ -1,0 +1,13 @@
+# 04e pilot · Timing transfer across block widths
+
+Local registration, December 15, 2026. This same-day challenge leaves the distinct-day study open. Synthetic single-block computation on CPU. No GPU, production model, memory simulator or end-to-end serving claim.
+
+Keep the 04b tile profile and controller estimates fixed for both widths. Compile the identical C block with feed-forward width 128 and a second version with only that constant changed to 256. Check both against float64 reference results. Reuse synthetic inputs and randomization procedure, not necessarily the same weight values or hidden states. Warm each binary up for 64 launches. Alternate paired blocks in seeded random order. For each width collect 7 raw timings per shape and 3 per scheduled launch. Retain all samples and use the rounded median plus simulated 3 µs dispatch for schedules. No measured policy or network time.
+
+Before capture, lock 32 new calibration and 64 new test launch shapes disjoint from all earlier standalone shapes. Also lock point, upper and cap-4 forecasts on four matched repeats (14100000–03) and 8 unseen episodes (20400000–07), each with 24 jobs. Use SHA-256 workload digests. The feedback from observed launch durations must drive admissions during capture. Compare the forecasts against native medians with independent replay in both languages.
+
+Primary descriptive question for each width is whether the unmodified point model attains ≤5% mean absolute percentage error on 64 test shapes. Secondary rescue test scales predictions by the median observed/predicted ratio from the 32 calibration shapes only, with the same threshold. Report pooled successes, stall counts and strict pairwise reversals in pass rankings for both unmodified and rescaled service predictions on fresh inputs. Keep controller settings unchanged. Describe repeats separately. No refitting beyond one scalar, outlier removal, stopping based on outcomes or claims of statistical significance. Stop after 100,000 measured forwards or 120 seconds. A rerun is new evidence and must stay outside the archived measurements.
+
+## Replacement design before analysis
+
+The first capture (forecast hash 756ccbb6524170cedb100d1b33d7a4797190260545fad617cf5cc18366c91121) used 16 new seeds starting at 20100000. Its schedule-level budget check found an overrun after the last attempted schedule, before writing observations or computing results. That attempt failed and has no analyzed results. The replacement above halves fresh episodes, moves all standalone shape and workload seeds, retains the intended repeats and adds a per-launch ceiling. Exclude earlier standalone inputs. The smaller sample is a pilot.

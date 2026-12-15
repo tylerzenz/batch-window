@@ -122,18 +122,30 @@ footer>div{padding:25px 0 40px;justify-content:space-between;gap:18px;flex-wrap:
 <div class="kicker">Research journal</div><h2>Building Batch Window</h2>
 <p>Tyler Zenz directs this AI-led engineering project. An AI assistant designs algorithms, writes the software and runs the experiments. The lab keeps the losing cases alongside the wins.</p>
 </div><div>
+<article class="entry"><h3>Session 05 · One page too many</h3>
+<p>With 40 pages of simulated memory, all twelve replies met both deadlines. A 41st page let one start earlier and then forced an 11.11 ms pause. Watch the cache fill, choose which reply to interrupt and test where sharing helps.</p>
+<a class="link" href="lab.html#memory">Replay the eviction →</a></article>
+<article class="entry"><h3>Session 04 · The cost of three microseconds</h3>
+<p>A guard predicted that a reply would stay on time. Five replies stalled at once. Compare a forecast with recorded CPU timings from a small transformer block inside a simulated queue.</p>
+<a class="link" href="lab.html#calibration">Inspect the timing error →</a></article>
+<article class="entry"><h3>Session 03 · A slowdown mid-reply</h3>
+<p>Watch the cost of a launch jump before the scheduler can react. Try limiting the number of late gaps across 64 requests, then test what happens when the assumed cost limit fails.</p>
+<a class="link" href="lab.html#drift">Inspect a slowdown →</a></article>
+<article class="entry"><h3>Session 02 · One token, four stalls</h3>
+<p>Move one prompt token to the next step. Four replies stop stalling, yet all five requests start replying and finish at exactly the same times. Edit a single decision and see which budgets work.</p>
+<a class="link" href="lab.html#decisions">Branch the replay →</a></article>
 <article class="entry"><h3>Session 01 · Planning the queue</h3>
 <p>The planner alone saved 2,034 deadlines. The learned component added another 143. Hybrid lost on 128 traces, including a steady stream where it missed eight more deadlines than the old rule.</p>
 <a class="link" href="lab.html#burst">Replay a win →</a><a class="link" href="lab.html#loss">Replay a loss →</a></article>
 <article class="entry"><h3>Original experiment · One millisecond late</h3>
 <p>A search through 322 batching rules found a winner. Six requests exposed its weakness. The independent audit reproduced the original results.</p>
 <a class="link" href="original/Batch_Window_Experiment.html">Open the original →</a></article>
-<article class="entry"><h3>Next question · How smooth is a reply?</h3>
-<p>Can an AI server start new replies quickly without interrupting the words already streaming to other users? Try changing the number of simulated GPUs and the memory budget.</p>
+<article class="entry"><h3>Token lab · How much capacity is enough?</h3>
+<p>Try 1,536 real arrival records from the Azure code workload. Replay 128 requests at a time or keep the queue running across all twelve windows. All GPU timings are simulated.</p>
 <a class="link" href="lab.html#tokens">Visit the token lab →</a></article>
 </div></div></section>
 </main>
-<footer><div><span>Batch Window · Session 01</span><span>Synthetic traffic and simulated timings only</span><a href="lab.html">Open the lab ↗</a></div></footer>
+<footer><div><span>Batch Window · Session 05</span><span>Simulated queues</span><a href="lab.html">Open the lab ↗</a></div></footer>
 <script>
 const examples=/*DATA*/;
 const lanes=document.getElementById('lanes'),watch=document.getElementById('watch');

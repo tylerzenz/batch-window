@@ -13,6 +13,10 @@
   <div class="brand"><svg width="32" height="29" viewBox="0 0 32 29" aria-hidden="true" fill="currentColor"><path d="M1 26 9 3h6L7 26zM10 26l8-23h6l-8 23zM19 26l8-23h5l-8 23z"/></svg>Batch Window</div>
   <nav aria-label="Lab sections">
     <button data-page="replay" class="active"><i data-icon="activity"></i>Replay</button>
+    <button data-page="decisions"><i data-icon="fork"></i>Decisions</button>
+    <button data-page="drift"><i data-icon="sliders"></i>Drift</button>
+    <button data-page="calibration"><i data-icon="scope"></i>Calibration</button>
+    <button data-page="memory"><i data-icon="layers"></i>Memory</button>
     <button data-page="bench"><i data-icon="chart"></i>Benchmarks</button>
     <button data-page="tokens"><i data-icon="cpu"></i>Token lab</button>
     <button data-page="findings"><i data-icon="book"></i>Findings</button>
@@ -77,10 +81,14 @@
     <div id="journal" class="scrolltable"></div>
   </div>
 </section>
+<section id="decisions" hidden></section>
+<section id="drift" hidden></section>
+<section id="calibration" hidden></section>
+<section id="memory" hidden></section>
 <section id="bench" hidden></section>
 <section id="tokens" hidden></section>
 <section id="findings" hidden></section>
-<footer><span>Batch Window &nbsp; / &nbsp; Inference systems lab</span><span>Simulated data only &nbsp;·&nbsp; <a href="original/Batch_Window_Experiment.html" target="_blank" rel="noopener">Original experiment ↗</a></span></footer>
+<footer><span>Batch Window &nbsp; / &nbsp; Inference systems lab</span><span>Simulated queues &nbsp;·&nbsp; <a href="original/Batch_Window_Experiment.html" target="_blank" rel="noopener">Original experiment ↗</a></span></footer>
 </main>
 <dialog id="modal"><div class="bar"><h2 id="modalTitle"></h2><button class="iconbtn" id="close" aria-label="Close"><i data-icon="x"></i></button></div><div id="body"></div></dialog>
 <div id="tip" role="tooltip" hidden></div>

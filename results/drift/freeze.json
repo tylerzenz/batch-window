@@ -1,0 +1,45 @@
+{
+  "rules": {
+    "legacy": {
+      "mode": "legacy"
+    },
+    "probe": {
+      "mode": "probe"
+    },
+    "tuned": {
+      "mode": "tuned",
+      "reserve": 160
+    },
+    "ceiling": {
+      "mode": "ceiling"
+    },
+    "track": {
+      "mode": "track"
+    },
+    "rolling": {
+      "mode": "rolling"
+    },
+    "fallback": {
+      "mode": "fallback"
+    },
+    "pace": {
+      "mode": "pace"
+    }
+  },
+  "development": 1140,
+  "hashes": {
+    "src/drift/engine.mjs": "446e61346bbdb8fb7cbc1c22ae8d51a67f591e50916dd02329e16c7bcd1a0a10",
+    "src/drift/control.mjs": "3dcb9139a2c89e2073a9eaf79549e7ca97d517415d7bf403de65eb7bc9a83620",
+    "src/drift/world.mjs": "bc1cfd7f6759c01ae54e54b1e18604bc70165b1ab9077f3be786475cbc5f31c9",
+    "src/drift/metrics.mjs": "313d13e6423e158a32f81e3ed7ca7d696f235eb4b19c2e73462a9d177ef7c698",
+    "src/stream/probe.mjs": "9088dffc834d43d82edbbf0185a8de4cda9ca58a026a62c0a009b15d0f1ec750",
+    "src/workloads.mjs": "7bcf32d6d98e6a307b596cd8348cdf2eab6c7c8b40d5e3a5d04141f5da96bf9b",
+    "src/metrics.mjs": "b06b977d53f30497a2e2cf5325c3090daffa1956d9f1fd5b2ea6468ae06467ce",
+    "research/drift/protocol.md": "78e89339819caf04342f80ca973d6b68f9a4bad97e471d830fca6602d144b9c1",
+    "research/drift/common.mjs": "8755c0d43de15aa9735537ea5dd0c86aeac6542c212b651068f3fb7971c526da",
+    "research/drift/select.mjs": "8973fa209381c799ba8043ad10090934a1faa08774deea13b45d47327737d67b",
+    "research/drift/evaluate.mjs": "799de78f04e62036281e00aeeaceb8a31d46d211f5bf001a5b44737fb8819ce3",
+    "results/drift/pilot.json": "68ee57419a97ed38fb2cd7b6a3242c55d296f3892f9921f4b60d9aeaf6f60ad5",
+    "results/drift/validation.json": "6f598d2faa8c4588539f637a7e89d75ff2ae8bfa5907b83a37fb21d124c6f945"
+  }
+}

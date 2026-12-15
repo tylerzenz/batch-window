@@ -1,0 +1,180 @@
+/* Streaming decisions. The timeline and allocation editor stay separate from
+   frozen study results so edits cannot silently change the historical table. */
+nav button{white-space:nowrap}
+#decisions{--blue:#a8b7d1}
+#decisions .heading{padding-bottom:18px}
+#decisions .heading .tools{max-width:100%}
+#decisions select{margin-top:5px}
+#decisions #sCase,#decisions #sRequest{margin-top:0;width:auto;max-width:100%;padding-right:36px}
+#sCase{font-weight:550}
+.s-controls,.s-buttons,.s-legend,#sTotals,.s-live,.s-inputs,.s-main,#sInspect,.s-studies{display:grid;gap:16px;align-items:center}
+.s-controls{display:flex;flex-wrap:wrap;margin-bottom:16px;gap:12px 20px}
+#sSettings{margin-left:auto}
+#sReplayNote{margin:0 0 16px}
+.s-charge{margin-bottom:12px;color:var(--muted);font-size:12px}
+.s-charge summary{cursor:pointer;color:#dce3ee}
+#sCharge>div{display:flex;justify-content:space-between;margin-top:7px;gap:8px}
+#sCharge b{font:11px var(--mono)}
+#decisions .s-controls .switch button{min-height:33px}
+#decisions .switch .active{background:#30374a;color:#f5f8ff}
+#decisions .switch .active .icon{color:var(--b)}
+#sConfig{margin:0 0 16px}
+#sConfig .bar{margin-top:14px}
+.s-inputs{grid-template-columns:repeat(4,minmax(0,1fr))}
+#sManual{margin-top:14px}
+#sJobs{height:116px;font:13px/1.58 var(--mono);padding:10px 14px;margin-bottom:4px}
+.s-main{grid-template-columns:minmax(0,1fr) clamp(298px,25vw,345px);align-items:start}
+.s-stage{padding-bottom:0;overflow:hidden;background:linear-gradient(170deg,#181c25,#12151c 64%)}
+.s-legend{display:flex;gap:16px;font-size:12px;color:#a7b0c0}
+.s-legend span{white-space:nowrap}
+#sTotals,.s-live,.s-studies{grid-template-columns:repeat(2,minmax(0,1fr))}
+#sTotals{margin:19px 0 10px;gap:10px}
+#sTotals>div{border:1px solid #303542;background:#10131a;border-radius:10px;padding:14px 18px;min-width:0}
+#sTotals b,#sInspect b,#sLive b,.s-lab.a,.s-lab.b{color:var(--color)}
+#sTotals b{font:600 13px var(--head)}
+#sTotals strong{display:block;letter-spacing:-1.2px;font:700 32px/1.25 var(--head);margin:2px 0}
+#sTotals small{color:#b4bdce;font:500 16px var(--head);letter-spacing:-.4px}
+#sTotals span{font-size:12px;color:var(--muted)}
+#sTotals em{font-style:normal}
+#sChart{min-height:94px;cursor:crosshair}
+#sChart svg,#sStrip svg,#sCost svg{width:100%;height:auto;display:block}
+.s-live{font:11px/1.5 var(--mono);padding:8px 0 14px;color:#a9b2c5}
+#sLive b{margin-right:4px}
+#sTime{margin:0;flex:1;min-width:50px}
+#sClock{font-size:12px;min-width:78px;color:#d6dcea}
+#sZoom{min-height:30px;padding:0 10px}
+.s-side{padding:21px;min-width:0}
+.s-kicker{font:11px/1.5 var(--mono);letter-spacing:.075em;color:var(--b);text-transform:uppercase}
+#sIteration{font-size:11px;white-space:nowrap}
+.s-note{font-size:12px;line-height:1.55;color:var(--muted);margin:8px 0}
+#sStrip{min-width:0;flex:1;height:48px;background:#10131a;cursor:crosshair;border-radius:6px}
+.s-side .iconbtn{width:22px}
+.s-lab{margin:16px 0 8px}
+.s-slider{margin-top:16px}
+.s-slider .bar{justify-content:space-between;gap:4px;margin:6px 0 8px}
+.s-slider .btn{min-height:31px;font:13px var(--mono)}
+#sAmount{font:700 22px var(--head);letter-spacing:-.045em}
+#sBudget{margin:0}
+.s-buttons{display:flex;justify-content:space-between;gap:6px;margin:3px 0 0}
+.s-buttons .textbtn,#sLandscape .textbtn{color:var(--b);font-size:13px}
+#sDelta,#sPolicyDelta{margin:14px 0;border-top:1px solid var(--edge);padding-top:14px}
+#sDelta .s-kicker,#sPolicyDelta .s-kicker{color:#aab5ca;font-size:10.5px}
+.s-key{font:600 clamp(14px,1.15vw,17px)/1.5 var(--head);letter-spacing:-.02em;margin-top:3px}
+.s-key small{font:12px system-ui;color:var(--muted)}
+#sScan,#sIntervene{width:100%}
+#sLandscape{margin-top:12px}
+#sLandscape .s-buttons{color:var(--muted);font:11px var(--mono)}
+.s-spectrum{display:flex;align-items:flex-end;height:48px;cursor:pointer;background:var(--bg)}
+.s-spectrum i{flex:1}
+#decisions .s-focus{margin-top:16px}
+#sRequest{font-size:13px;height:34px}
+#sJobInfo{margin-block:0}
+#sInspect{grid-template-columns:repeat(4,minmax(0,1fr));margin:18px 0 15px;gap:14px}
+#sInspect div+div{border-left:1px solid var(--rule);padding-left:20px}
+#sInspect small{font-size:12px;color:var(--muted)}
+#sInspect span{display:flex;gap:14px;margin-top:4px;align-items:center}
+#sInspect b{font:12px var(--mono)}
+#sInspect strong{font:550 15px var(--mono)}
+.s-copy,.s-detail p{color:#b2bccd;font-size:14px;line-height:1.58;margin-top:10px}
+.s-copy b{color:var(--ink);font-weight:600}
+#sFinding{padding-top:13px;border-top:1px solid var(--rule)}
+#decisions .s-detail{padding-block:16px}
+.s-detail summary{font-size:13px}
+.s-detail p{max-width:95ch}
+.s-evidence-head{margin:6px 0 12px}
+.s-evidence-head h2{font-size:clamp(21px,2vw,29px);letter-spacing:-.045em}
+.s-evidence .s-copy{max-width:102ch}
+#sTable{margin:16px 0 12px}
+#sTable table{min-width:855px;width:100%}
+#sTable td,#sTable th{padding:10px 12px}
+#sTable th{text-align:right}
+#sTable th:first-child{text-align:left}
+#sTable tbody tr{cursor:pointer}
+#sTable tbody tr:hover{background:#222732}
+#sTable button{font-weight:550;color:#e2e9f6;white-space:nowrap}
+.s-attain{display:flex;align-items:center;justify-content:flex-end;gap:10px}
+.s-attain i{width:70px;background:linear-gradient(to right,var(--b) var(--pct),#303542 var(--pct));height:5px;border-radius:4px}
+.s-studies{align-items:start;border-top:1px solid var(--rule);margin-top:19px;padding-top:23px;gap:36px}
+.s-studies h3{margin:6px 0;font-size:19px}
+#sFeedback{margin:18px 0}
+#sFeedback div{display:flex;justify-content:space-between;border-bottom:1px solid var(--rule);padding:11px 0}
+#sFeedback b{font:13px var(--mono)}
+#sProbe .s-inputs{grid-template-columns:1fr 1fr .85fr;margin-top:19px;align-items:end}
+#sProbe .s-inputs input{width:100%;margin:15px 0}
+#sProbe output{color:#eff5fa;margin-left:5px}
+#sMeter{max-width:550px;margin-top:10px}
+#sMeter svg{display:block;width:100%}
+#sDecide{padding:10px 0}
+#sDecide b{font-size:13px}
+#sDecide>div{display:flex;justify-content:space-between;gap:8px;font-size:13px;margin-bottom:6px}
+#sCost{max-width:405px;margin:16px auto 0}
+@media(max-width:1190px){
+  nav{gap:16px}
+  .top{gap:26px}
+  .status{display:none}
+}
+@media(max-width:960px){
+  .s-main{grid-template-columns:minmax(0,1fr)}
+  .s-side{order:-1}
+  #sForkPanel,#sPolicyPanel{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px 22px;align-items:center}
+  #sForkPanel>.bar:first-child,#sPolicyPanel h2,#sPolicyPanel>p:first-of-type,#sLandscape{grid-column:1/-1}
+  #sForkPanel>.s-note{grid-column:2;grid-row:2}
+  #sForkPanel>.bar:nth-child(3){grid-column:1;grid-row:2}
+  #sForkPanel .s-buttons{grid-column:2}
+  #sDelta{grid-column:1;grid-row:4/6}
+  #sPolicyDelta,#sDelta{margin:0;border:0;padding:0}
+  .s-side .s-lab,.s-slider{margin-top:0}
+  #sInspect div+div{padding-left:12px}
+  .top{gap:15px}nav button{gap:6px}
+  .top .brand{font-size:18px}
+}
+@media(max-width:865px){
+  nav button .icon{display:none}
+}
+@media(max-width:790px){
+  .top{gap:0}nav{gap:8px}
+  .s-studies{grid-template-columns:1fr;gap:20px}
+  #sInspect,.s-inputs{grid-template-columns:1fr 1fr}
+  #sInspect div:nth-child(3){border-left:0;padding-left:0}
+}
+@media(max-width:620px){
+  #sProbe .s-inputs{grid-template-columns:1fr;gap:6px}
+  #decisions .heading .tools{width:100%;flex-wrap:nowrap}
+  #decisions #sCase{width:0;flex:1;margin:0;font-size:13px}
+  .s-controls{gap:8px 10px}
+  .s-controls .switch{width:100%;display:flex}
+  .s-controls .switch button{flex:1;padding-inline:5px}
+  #sSettings{margin-left:0;margin-right:auto}
+  .s-controls .textbtn{font-size:12px}
+  #sForkPanel,#sPolicyPanel{display:block}
+  .s-side{padding:15px 17px}
+  #sForkPanel .s-lab{margin-top:10px}
+  .s-side .s-lab{margin-top:16px}
+  .s-slider{margin-top:10px}
+  #sDelta,#sPolicyDelta{margin:10px 0}
+  .s-legend{gap:11px;font-size:11px;margin-left:0}
+  #sTotals{gap:6px;margin:14px 0 6px}
+  #sTotals>div{padding:10px}
+  #sTotals strong{font-size:26px}
+  #sTotals small{font-size:13px}
+  #sTotals b,#sTotals span{font-size:11px}
+  .s-stage{padding:14px 12px 0}
+  .s-stage .playback{margin-inline:-12px}
+  #sClock{font-size:10px;min-width:64px}
+  #sZoom{font-size:11px;padding:0 6px}
+  .s-live{font-size:10px;gap:6px}
+  #sInspect strong{font-size:13px}#sInspect span{gap:7px}
+  .s-evidence-head .push{margin-left:0}
+  #sJobInfo{margin-left:0}
+  #sRequest{max-width:130px}
+}
+@media(max-width:410px){
+  nav button{font-size:11px}
+  nav{gap:4px}
+  #sTotals>div{padding:8px}
+  #sTotals strong{font-size:22px}
+  #sInspect strong{font-size:12px}
+  #sInspect{gap:12px 6px}
+  #sInspect div+div{padding-left:7px}
+}
+@media(max-width:350px){nav button{font-size:10px;letter-spacing:-.25px}.s-controls .textbtn{font-size:11px;gap:4px}.s-controls .textbtn .icon{display:none}}

@@ -1,0 +1,9 @@
+{
+  "research/stream/addendum.md": "3f4a980b4473470015dedafc07812a9f8d60c4160ff0c19bb58005b947a723f6",
+  "research/stream/diagnose.mjs": "f6e337aa5d8b95679ef1b598bd5bd9eb8a90cad564f21489a51bd68929ff68f6",
+  "results/stream/freeze.json": "9a49114879fccb21ad6c4e13bf601ff93aaeda5ff41d5b5a83e5afb70cad8320",
+  "results/stream/study.json": "2675656937745a943443d9bd2ff00658dbbf6a28cfb6c8c57210d28cafa5be08",
+  "results/stream/traces.csv": "5b4e35ed9d228c150f77b36ea059cd87179ce8713127b35fa11119bf741eef60",
+  "results/stream/diagnostics.json": "a4bcbc9dbcab653e59972d852a73721ffc41ce492a5b9a532a9f730fcd3392ac",
+  "results/stream/diagnostics.csv": "f89e9124747155ae737876ef258cb19e24d3698de08465047094b464749062c5"
+}

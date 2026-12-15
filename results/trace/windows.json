@@ -1,0 +1,1158 @@
+{
+  "digests": [
+    "6b00a63c78624e7ee9e8ae1187d301c0f3854f10f4c9f643723ae05c295ecf51",
+    "68dd9ac842a3058a75c18cc0b093dcccdd484e5f8f084c16194d7e58202136c4"
+  ],
+  "n": 1536,
+  "input": 3668502,
+  "output": 34749,
+  "span": 59894067,
+  "conditions": {
+    "1": {
+      "settings": {
+        "gpus": 1,
+        "slots": 8,
+        "pages": 1024,
+        "chunk": 128
+      },
+      "pairs": [
+        {
+          "rows": [
+            {
+              "output": 3619,
+              "duration": 8352087,
+              "speed": 433.30487338074903,
+              "p95First": 3925.413,
+              "p95End": 3933.604,
+              "peakQueue": 61,
+              "tail": 125
+            },
+            {
+              "output": 3619,
+              "duration": 7041055,
+              "speed": 513.9854751880223,
+              "p95First": 2648.287,
+              "p95End": 2677.468,
+              "peakQueue": 46,
+              "tail": 125
+            }
+          ],
+          "speedChange": 18.619823307728755,
+          "firstChange": -1277.1260000000002,
+          "endChange": -1256.136,
+          "firstBetter": true,
+          "faster": true,
+          "slower": false
+        },
+        {
+          "rows": [
+            {
+              "output": 4126,
+              "duration": 8800736,
+              "speed": 468.8244255934958,
+              "p95First": 3206.152,
+              "p95End": 3251.28,
+              "peakQueue": 63,
+              "tail": 125
+            },
+            {
+              "output": 4126,
+              "duration": 7672086,
+              "speed": 537.7937630000498,
+              "p95First": 2173.008,
+              "p95End": 2274.057,
+              "peakQueue": 48,
+              "tail": 121
+            }
+          ],
+          "speedChange": 14.711122894086447,
+          "firstChange": -1033.1440000000002,
+          "endChange": -977.2230000000004,
+          "firstBetter": true,
+          "faster": true,
+          "slower": false
+        },
+        {
+          "rows": [
+            {
+              "output": 3610,
+              "duration": 9749734,
+              "speed": 370.26651188637555,
+              "p95First": 4367.988,
+              "p95End": 4372.975,
+              "peakQueue": 67,
+              "tail": 125
+            },
+            {
+              "output": 3610,
+              "duration": 9171998,
+              "speed": 393.58927029857614,
+              "p95First": 3759.271,
+              "p95End": 3835.967,
+              "peakQueue": 63,
+              "tail": 127
+            }
+          ],
+          "speedChange": 6.298911098759508,
+          "firstChange": -608.7170000000001,
+          "endChange": -537.0080000000003,
+          "firstBetter": true,
+          "faster": true,
+          "slower": false
+        },
+        {
+          "rows": [
+            {
+              "output": 1992,
+              "duration": 7637752,
+              "speed": 260.8097251652057,
+              "p95First": 3050.193,
+              "p95End": 3061.671,
+              "peakQueue": 62,
+              "tail": 126
+            },
+            {
+              "output": 1992,
+              "duration": 7541454,
+              "speed": 264.1400451424884,
+              "p95First": 2910.052,
+              "p95End": 2946.516,
+              "peakQueue": 60,
+              "tail": 125
+            }
+          ],
+          "speedChange": 1.2769155656190412,
+          "firstChange": -140.14100000000008,
+          "endChange": -115.15499999999975,
+          "firstBetter": true,
+          "faster": true,
+          "slower": false
+        },
+        {
+          "rows": [
+            {
+              "output": 2066,
+              "duration": 6834814,
+              "speed": 302.2759653737468,
+              "p95First": 2266.956,
+              "p95End": 2295.566,
+              "peakQueue": 44,
+              "tail": 125
+            },
+            {
+              "output": 2066,
+              "duration": 6589842,
+              "speed": 313.5128277734125,
+              "p95First": 1977.51,
+              "p95End": 2015.886,
+              "peakQueue": 42,
+              "tail": 123
+            }
+          ],
+          "speedChange": 3.7174184145841505,
+          "firstChange": -289.44600000000014,
+          "endChange": -279.67999999999984,
+          "firstBetter": true,
+          "faster": true,
+          "slower": false
+        },
+        {
+          "rows": [
+            {
+              "output": 2726,
+              "duration": 7293416,
+              "speed": 373.7617599215512,
+              "p95First": 2102.277,
+              "p95End": 2127.328,
+              "peakQueue": 47,
+              "tail": 126
+            },
+            {
+              "output": 2726,
+              "duration": 6855102,
+              "speed": 397.6600202301877,
+              "p95First": 1790.75,
+              "p95End": 1832.015,
+              "peakQueue": 40,
+              "tail": 126
+            }
+          ],
+          "speedChange": 6.39398217561169,
+          "firstChange": -311.52700000000004,
+          "endChange": -295.3129999999999,
+          "firstBetter": true,
+          "faster": true,
+          "slower": false
+        },
+        {
+          "rows": [
+            {
+              "output": 3117,
+              "duration": 8563397,
+              "speed": 363.99106569507404,
+              "p95First": 3377.277,
+              "p95End": 3424.46,
+              "peakQueue": 70,
+              "tail": 127
+            },
+            {
+              "output": 3117,
+              "duration": 8190361,
+              "speed": 380.5693057973879,
+              "p95First": 2961.625,
+              "p95End": 3080.07,
+              "peakQueue": 67,
+              "tail": 127
+            }
+          ],
+          "speedChange": 4.554573357633451,
+          "firstChange": -415.65200000000004,
+          "endChange": -344.3899999999999,
+          "firstBetter": true,
+          "faster": true,
+          "slower": false
+        },
+        {
+          "rows": [
+            {
+              "output": 1786,
+              "duration": 6000706,
+              "speed": 297.63164534306463,
+              "p95First": 1198.13,
+              "p95End": 1219.546,
+              "peakQueue": 29,
+              "tail": 126
+            },
+            {
+              "output": 1786,
+              "duration": 5706358,
+              "speed": 312.98421865575204,
+              "p95First": 985.82,
+              "p95End": 1023.595,
+              "peakQueue": 26,
+              "tail": 127
+            }
+          ],
+          "speedChange": 5.158246292994573,
+          "firstChange": -212.31000000000006,
+          "endChange": -195.95100000000002,
+          "firstBetter": true,
+          "faster": true,
+          "slower": false
+        },
+        {
+          "rows": [
+            {
+              "output": 3901,
+              "duration": 8301559,
+              "speed": 469.9117358558796,
+              "p95First": 3181.572,
+              "p95End": 3214.184,
+              "peakQueue": 61,
+              "tail": 126
+            },
+            {
+              "output": 3901,
+              "duration": 6921959,
+              "speed": 563.5687816122575,
+              "p95First": 1921.784,
+              "p95End": 2057.106,
+              "peakQueue": 42,
+              "tail": 126
+            }
+          ],
+          "speedChange": 19.93077393263958,
+          "firstChange": -1259.788,
+          "endChange": -1157.078,
+          "firstBetter": true,
+          "faster": true,
+          "slower": false
+        },
+        {
+          "rows": [
+            {
+              "output": 2602,
+              "duration": 8010605,
+              "speed": 324.81941126793794,
+              "p95First": 2868.81,
+              "p95End": 2875.457,
+              "peakQueue": 49,
+              "tail": 126
+            },
+            {
+              "output": 2602,
+              "duration": 7490417,
+              "speed": 347.37718874663454,
+              "p95First": 2365.963,
+              "p95End": 2429.617,
+              "peakQueue": 45,
+              "tail": 126
+            }
+          ],
+          "speedChange": 6.9447134919190745,
+          "firstChange": -502.84699999999975,
+          "endChange": -445.8399999999997,
+          "firstBetter": true,
+          "faster": true,
+          "slower": false
+        },
+        {
+          "rows": [
+            {
+              "output": 2616,
+              "duration": 6693356,
+              "speed": 390.83532984051647,
+              "p95First": 1894.496,
+              "p95End": 1905.459,
+              "peakQueue": 44,
+              "tail": 124
+            },
+            {
+              "output": 2616,
+              "duration": 6155652,
+              "speed": 424.9752910008558,
+              "p95First": 1418.705,
+              "p95End": 1467.03,
+              "peakQueue": 34,
+              "tail": 124
+            }
+          ],
+          "speedChange": 8.735126677076611,
+          "firstChange": -475.79100000000017,
+          "endChange": -438.4290000000001,
+          "firstBetter": true,
+          "faster": true,
+          "slower": false
+        },
+        {
+          "rows": [
+            {
+              "output": 2588,
+              "duration": 6331341,
+              "speed": 408.76016629020614,
+              "p95First": 1218.355,
+              "p95End": 1257.588,
+              "peakQueue": 26,
+              "tail": 126
+            },
+            {
+              "output": 2588,
+              "duration": 5723517,
+              "speed": 452.16953142621924,
+              "p95First": 655.865,
+              "p95End": 775.582,
+              "peakQueue": 17,
+              "tail": 126
+            }
+          ],
+          "speedChange": 10.619764036692825,
+          "firstChange": -562.49,
+          "endChange": -482.006,
+          "firstBetter": true,
+          "faster": true,
+          "slower": false
+        }
+      ],
+      "tally": {
+        "faster": 12,
+        "equal": 0,
+        "slower": 0,
+        "first": 12,
+        "reversal": 0
+      },
+      "pooled": 8.82873215280624,
+      "combined": {
+        "rows": [
+          {
+            "output": 34749,
+            "duration": 91371225,
+            "speed": 380.3057253528121,
+            "p95First": 31373.627,
+            "p95End": 31400.411,
+            "peakQueue": 571,
+            "tail": 1534
+          },
+          {
+            "output": 34749,
+            "duration": 83171737,
+            "speed": 417.7981758394682,
+            "p95First": 23322.95,
+            "p95End": 23353.787,
+            "peakQueue": 464,
+            "tail": 1534
+          }
+        ],
+        "speedChange": 9.858502774806798,
+        "firstChange": -8050.677,
+        "endChange": -8046.624,
+        "firstBetter": true,
+        "faster": true,
+        "slower": false
+      }
+    },
+    "2": {
+      "settings": {
+        "gpus": 2,
+        "slots": 8,
+        "pages": 1024,
+        "chunk": 128
+      },
+      "pairs": [
+        {
+          "rows": [
+            {
+              "output": 3619,
+              "duration": 4406181,
+              "speed": 821.3461952652422,
+              "p95First": 453.997,
+              "p95End": 532.163,
+              "peakQueue": 15,
+              "tail": 125
+            },
+            {
+              "output": 3619,
+              "duration": 4498393,
+              "speed": 804.5095215113486,
+              "p95First": 281.752,
+              "p95End": 384.832,
+              "peakQueue": 7,
+              "tail": 125
+            }
+          ],
+          "speedChange": -2.0498875931916127,
+          "firstChange": -172.245,
+          "endChange": -147.33100000000002,
+          "firstBetter": true,
+          "faster": false,
+          "slower": true
+        },
+        {
+          "rows": [
+            {
+              "output": 4126,
+              "duration": 5511997,
+              "speed": 748.549028600705,
+              "p95First": 758.495,
+              "p95End": 787.106,
+              "peakQueue": 17,
+              "tail": 123
+            },
+            {
+              "output": 4126,
+              "duration": 5466858,
+              "speed": 754.7296820221048,
+              "p95First": 337.367,
+              "p95End": 415.069,
+              "peakQueue": 9,
+              "tail": 123
+            }
+          ],
+          "speedChange": 0.8256845156760839,
+          "firstChange": -421.128,
+          "endChange": -372.037,
+          "firstBetter": true,
+          "faster": true,
+          "slower": false
+        },
+        {
+          "rows": [
+            {
+              "output": 3610,
+              "duration": 5525508,
+              "speed": 653.3335939428556,
+              "p95First": 450.42,
+              "p95End": 515.403,
+              "peakQueue": 13,
+              "tail": 125
+            },
+            {
+              "output": 3610,
+              "duration": 5378544,
+              "speed": 671.1853616889626,
+              "p95First": 263.511,
+              "p95End": 343.001,
+              "peakQueue": 5,
+              "tail": 123
+            }
+          ],
+          "speedChange": 2.73241234058883,
+          "firstChange": -186.909,
+          "endChange": -172.40200000000004,
+          "firstBetter": true,
+          "faster": true,
+          "slower": false
+        },
+        {
+          "rows": [
+            {
+              "output": 1992,
+              "duration": 4899654,
+              "speed": 406.5593203111893,
+              "p95First": 422.685,
+              "p95End": 446.728,
+              "peakQueue": 10,
+              "tail": 127
+            },
+            {
+              "output": 1992,
+              "duration": 4899654,
+              "speed": 406.5593203111893,
+              "p95First": 383.552,
+              "p95End": 417.644,
+              "peakQueue": 9,
+              "tail": 127
+            }
+          ],
+          "speedChange": 0,
+          "firstChange": -39.13299999999998,
+          "endChange": -29.084000000000003,
+          "firstBetter": true,
+          "faster": false,
+          "slower": false
+        },
+        {
+          "rows": [
+            {
+              "output": 2066,
+              "duration": 4556344,
+              "speed": 453.43371791067574,
+              "p95First": 213.355,
+              "p95End": 294.287,
+              "peakQueue": 9,
+              "tail": 123
+            },
+            {
+              "output": 2066,
+              "duration": 4523344,
+              "speed": 456.7417379708464,
+              "p95First": 229.739,
+              "p95End": 276.596,
+              "peakQueue": 6,
+              "tail": 123
+            }
+          ],
+          "speedChange": 0.7295487586175264,
+          "firstChange": 16.384000000000015,
+          "endChange": -17.690999999999974,
+          "firstBetter": false,
+          "faster": true,
+          "slower": false
+        },
+        {
+          "rows": [
+            {
+              "output": 2726,
+              "duration": 5255309,
+              "speed": 518.7135523334593,
+              "p95First": 527.689,
+              "p95End": 569.645,
+              "peakQueue": 16,
+              "tail": 126
+            },
+            {
+              "output": 2726,
+              "duration": 5255309,
+              "speed": 518.7135523334593,
+              "p95First": 341.117,
+              "p95End": 427.02,
+              "peakQueue": 12,
+              "tail": 126
+            }
+          ],
+          "speedChange": 0,
+          "firstChange": -186.57199999999995,
+          "endChange": -142.625,
+          "firstBetter": true,
+          "faster": false,
+          "slower": false
+        },
+        {
+          "rows": [
+            {
+              "output": 3117,
+              "duration": 5477303,
+              "speed": 569.0756929094483,
+              "p95First": 527.625,
+              "p95End": 556.007,
+              "peakQueue": 18,
+              "tail": 127
+            },
+            {
+              "output": 3117,
+              "duration": 5279565,
+              "speed": 590.3895491389916,
+              "p95First": 413.49,
+              "p95End": 467.081,
+              "peakQueue": 11,
+              "tail": 127
+            }
+          ],
+          "speedChange": 3.7453464442619877,
+          "firstChange": -114.13499999999999,
+          "endChange": -88.92599999999993,
+          "firstBetter": true,
+          "faster": true,
+          "slower": false
+        },
+        {
+          "rows": [
+            {
+              "output": 1786,
+              "duration": 4812623,
+              "speed": 371.1073981901346,
+              "p95First": 181.071,
+              "p95End": 211.582,
+              "peakQueue": 5,
+              "tail": 124
+            },
+            {
+              "output": 1786,
+              "duration": 4785440,
+              "speed": 373.2154201076599,
+              "p95First": 213.259,
+              "p95End": 238.531,
+              "peakQueue": 5,
+              "tail": 126
+            }
+          ],
+          "speedChange": 0.568035541141465,
+          "firstChange": 32.18799999999999,
+          "endChange": 26.949000000000012,
+          "firstBetter": false,
+          "faster": true,
+          "slower": false
+        },
+        {
+          "rows": [
+            {
+              "output": 3901,
+              "duration": 5176939,
+              "speed": 753.5340864553359,
+              "p95First": 444.863,
+              "p95End": 517.842,
+              "peakQueue": 10,
+              "tail": 126
+            },
+            {
+              "output": 3901,
+              "duration": 5176939,
+              "speed": 753.5340864553359,
+              "p95First": 235.847,
+              "p95End": 288.873,
+              "peakQueue": 7,
+              "tail": 126
+            }
+          ],
+          "speedChange": 0,
+          "firstChange": -209.016,
+          "endChange": -228.969,
+          "firstBetter": true,
+          "faster": false,
+          "slower": false
+        },
+        {
+          "rows": [
+            {
+              "output": 2602,
+              "duration": 5123580,
+              "speed": 507.8480281365764,
+              "p95First": 335.057,
+              "p95End": 371.36,
+              "peakQueue": 7,
+              "tail": 126
+            },
+            {
+              "output": 2602,
+              "duration": 5137520,
+              "speed": 506.4700478051667,
+              "p95First": 300.285,
+              "p95End": 415.465,
+              "peakQueue": 7,
+              "tail": 122
+            }
+          ],
+          "speedChange": -0.27133714321306845,
+          "firstChange": -34.77199999999999,
+          "endChange": 44.10499999999996,
+          "firstBetter": true,
+          "faster": false,
+          "slower": true
+        },
+        {
+          "rows": [
+            {
+              "output": 2616,
+              "duration": 4900115,
+              "speed": 533.8650215352088,
+              "p95First": 314.983,
+              "p95End": 335.273,
+              "peakQueue": 10,
+              "tail": 127
+            },
+            {
+              "output": 2616,
+              "duration": 4898277,
+              "speed": 534.0653458348721,
+              "p95First": 211.9,
+              "p95End": 270.699,
+              "peakQueue": 5,
+              "tail": 127
+            }
+          ],
+          "speedChange": 0.03752339853382303,
+          "firstChange": -103.083,
+          "endChange": -64.57400000000001,
+          "firstBetter": true,
+          "faster": true,
+          "slower": false
+        },
+        {
+          "rows": [
+            {
+              "output": 2588,
+              "duration": 5412987,
+              "speed": 478.1094061374986,
+              "p95First": 170.656,
+              "p95End": 238.053,
+              "peakQueue": 5,
+              "tail": 127
+            },
+            {
+              "output": 2588,
+              "duration": 5412987,
+              "speed": 478.1094061374986,
+              "p95First": 152.197,
+              "p95End": 235.765,
+              "peakQueue": 3,
+              "tail": 127
+            }
+          ],
+          "speedChange": 0,
+          "firstChange": -18.459000000000003,
+          "endChange": -2.288000000000011,
+          "firstBetter": true,
+          "faster": false,
+          "slower": false
+        }
+      ],
+      "tally": {
+        "faster": 6,
+        "equal": 4,
+        "slower": 2,
+        "first": 10,
+        "reversal": 2
+      },
+      "pooled": 0.5694183585248869,
+      "combined": {
+        "rows": [
+          {
+            "output": 34749,
+            "duration": 59926858,
+            "speed": 579.8568648468104,
+            "p95First": 477.607,
+            "p95End": 528.24,
+            "peakQueue": 18,
+            "tail": 1535
+          },
+          {
+            "output": 34749,
+            "duration": 59926858,
+            "speed": 579.8568648468104,
+            "p95First": 315.921,
+            "p95End": 380.357,
+            "peakQueue": 12,
+            "tail": 1535
+          }
+        ],
+        "speedChange": 0,
+        "firstChange": -161.68600000000004,
+        "endChange": -147.88299999999998,
+        "firstBetter": true,
+        "faster": false,
+        "slower": false
+      }
+    },
+    "4": {
+      "settings": {
+        "gpus": 4,
+        "slots": 8,
+        "pages": 1024,
+        "chunk": 128
+      },
+      "pairs": [
+        {
+          "rows": [
+            {
+              "output": 3619,
+              "duration": 4406181,
+              "speed": 821.3461952652422,
+              "p95First": 138.975,
+              "p95End": 177.927,
+              "peakQueue": 3,
+              "tail": 125
+            },
+            {
+              "output": 3619,
+              "duration": 4406181,
+              "speed": 821.3461952652422,
+              "p95First": 116.746,
+              "p95End": 163.973,
+              "peakQueue": 1,
+              "tail": 125
+            }
+          ],
+          "speedChange": 0,
+          "firstChange": -22.229,
+          "endChange": -13.95399999999998,
+          "firstBetter": true,
+          "faster": false,
+          "slower": false
+        },
+        {
+          "rows": [
+            {
+              "output": 4126,
+              "duration": 5412794,
+              "speed": 762.2680634068099,
+              "p95First": 147.634,
+              "p95End": 287.432,
+              "peakQueue": 5,
+              "tail": 126
+            },
+            {
+              "output": 4126,
+              "duration": 5447286,
+              "speed": 757.4414121087088,
+              "p95First": 125.983,
+              "p95End": 204.294,
+              "peakQueue": 2,
+              "tail": 123
+            }
+          ],
+          "speedChange": -0.6331960539615489,
+          "firstChange": -21.650999999999982,
+          "endChange": -83.138,
+          "firstBetter": true,
+          "faster": false,
+          "slower": true
+        },
+        {
+          "rows": [
+            {
+              "output": 3610,
+              "duration": 5224784,
+              "speed": 690.937654073355,
+              "p95First": 140.733,
+              "p95End": 197.514,
+              "peakQueue": 4,
+              "tail": 123
+            },
+            {
+              "output": 3610,
+              "duration": 5212084,
+              "speed": 692.6212240631578,
+              "p95First": 140.724,
+              "p95End": 206.564,
+              "peakQueue": 2,
+              "tail": 123
+            }
+          ],
+          "speedChange": 0.24366453034907476,
+          "firstChange": -0.009000000000014552,
+          "endChange": 9.049999999999983,
+          "firstBetter": true,
+          "faster": true,
+          "slower": false
+        },
+        {
+          "rows": [
+            {
+              "output": 1992,
+              "duration": 4899654,
+              "speed": 406.5593203111893,
+              "p95First": 140.715,
+              "p95End": 172.378,
+              "peakQueue": 3,
+              "tail": 127
+            },
+            {
+              "output": 1992,
+              "duration": 4899654,
+              "speed": 406.5593203111893,
+              "p95First": 140.688,
+              "p95End": 211.178,
+              "peakQueue": 2,
+              "tail": 127
+            }
+          ],
+          "speedChange": 0,
+          "firstChange": -0.027000000000015234,
+          "endChange": 38.80000000000001,
+          "firstBetter": true,
+          "faster": false,
+          "slower": false
+        },
+        {
+          "rows": [
+            {
+              "output": 2066,
+              "duration": 4441937,
+              "speed": 465.11240479097296,
+              "p95First": 125.272,
+              "p95End": 142.4,
+              "peakQueue": 3,
+              "tail": 123
+            },
+            {
+              "output": 2066,
+              "duration": 4441937,
+              "speed": 465.11240479097296,
+              "p95First": 125.263,
+              "p95End": 166.261,
+              "peakQueue": 1,
+              "tail": 123
+            }
+          ],
+          "speedChange": 0,
+          "firstChange": -0.009000000000000341,
+          "endChange": 23.86099999999999,
+          "firstBetter": true,
+          "faster": false,
+          "slower": false
+        },
+        {
+          "rows": [
+            {
+              "output": 2726,
+              "duration": 5255309,
+              "speed": 518.7135523334593,
+              "p95First": 140.098,
+              "p95End": 169.088,
+              "peakQueue": 4,
+              "tail": 126
+            },
+            {
+              "output": 2726,
+              "duration": 5255309,
+              "speed": 518.7135523334593,
+              "p95First": 140.715,
+              "p95End": 169.088,
+              "peakQueue": 2,
+              "tail": 126
+            }
+          ],
+          "speedChange": 0,
+          "firstChange": 0.6169999999999902,
+          "endChange": 0,
+          "firstBetter": false,
+          "faster": false,
+          "slower": false
+        },
+        {
+          "rows": [
+            {
+              "output": 3117,
+              "duration": 5143908,
+              "speed": 605.9595156056446,
+              "p95First": 140.733,
+              "p95End": 174.621,
+              "peakQueue": 6,
+              "tail": 127
+            },
+            {
+              "output": 3117,
+              "duration": 5143908,
+              "speed": 605.9595156056446,
+              "p95First": 140.724,
+              "p95End": 160.738,
+              "peakQueue": 2,
+              "tail": 127
+            }
+          ],
+          "speedChange": 0,
+          "firstChange": -0.009000000000014552,
+          "endChange": -13.88300000000001,
+          "firstBetter": true,
+          "faster": false,
+          "slower": false
+        },
+        {
+          "rows": [
+            {
+              "output": 1786,
+              "duration": 4699152,
+              "speed": 380.06857407464156,
+              "p95First": 139.067,
+              "p95End": 164.081,
+              "peakQueue": 3,
+              "tail": 123
+            },
+            {
+              "output": 1786,
+              "duration": 4699152,
+              "speed": 380.06857407464156,
+              "p95First": 139.048,
+              "p95End": 162.692,
+              "peakQueue": 1,
+              "tail": 123
+            }
+          ],
+          "speedChange": 0,
+          "firstChange": -0.019000000000005457,
+          "endChange": -1.3889999999999816,
+          "firstBetter": true,
+          "faster": false,
+          "slower": false
+        },
+        {
+          "rows": [
+            {
+              "output": 3901,
+              "duration": 5176939,
+              "speed": 753.5340864553359,
+              "p95First": 138.531,
+              "p95End": 174.863,
+              "peakQueue": 4,
+              "tail": 126
+            },
+            {
+              "output": 3901,
+              "duration": 5176939,
+              "speed": 753.5340864553359,
+              "p95First": 146.226,
+              "p95End": 175.157,
+              "peakQueue": 2,
+              "tail": 126
+            }
+          ],
+          "speedChange": 0,
+          "firstChange": 7.694999999999993,
+          "endChange": 0.29400000000001114,
+          "firstBetter": false,
+          "faster": false,
+          "slower": false
+        },
+        {
+          "rows": [
+            {
+              "output": 2602,
+              "duration": 5126001,
+              "speed": 507.6081725305945,
+              "p95First": 139.047,
+              "p95End": 198.771,
+              "peakQueue": 3,
+              "tail": 126
+            },
+            {
+              "output": 2602,
+              "duration": 5119911,
+              "speed": 508.21195915319623,
+              "p95First": 139.047,
+              "p95End": 198.771,
+              "peakQueue": 2,
+              "tail": 126
+            }
+          ],
+          "speedChange": 0.11894738013999984,
+          "firstChange": 0,
+          "endChange": 0,
+          "firstBetter": false,
+          "faster": true,
+          "slower": false
+        },
+        {
+          "rows": [
+            {
+              "output": 2616,
+              "duration": 4886413,
+              "speed": 535.3620334588992,
+              "p95First": 110.971,
+              "p95End": 157.385,
+              "peakQueue": 4,
+              "tail": 124
+            },
+            {
+              "output": 2616,
+              "duration": 4886413,
+              "speed": 535.3620334588992,
+              "p95First": 122.524,
+              "p95End": 159.105,
+              "peakQueue": 2,
+              "tail": 124
+            }
+          ],
+          "speedChange": 0,
+          "firstChange": 11.552999999999997,
+          "endChange": 1.7199999999999989,
+          "firstBetter": false,
+          "faster": false,
+          "slower": false
+        },
+        {
+          "rows": [
+            {
+              "output": 2588,
+              "duration": 5412987,
+              "speed": 478.1094061374986,
+              "p95First": 124.828,
+              "p95End": 167.43,
+              "peakQueue": 3,
+              "tail": 127
+            },
+            {
+              "output": 2588,
+              "duration": 5412987,
+              "speed": 478.1094061374986,
+              "p95First": 124.828,
+              "p95End": 170.118,
+              "peakQueue": 2,
+              "tail": 127
+            }
+          ],
+          "speedChange": 0,
+          "firstChange": 0,
+          "endChange": 2.687999999999988,
+          "firstBetter": false,
+          "faster": false,
+          "slower": false
+        }
+      ],
+      "tally": {
+        "faster": 2,
+        "equal": 9,
+        "slower": 1,
+        "first": 7,
+        "reversal": 1
+      },
+      "pooled": -0.026125690393663525,
+      "combined": {
+        "rows": [
+          {
+            "output": 34749,
+            "duration": 59926858,
+            "speed": 579.8568648468104,
+            "p95First": 139.067,
+            "p95End": 179.102,
+            "peakQueue": 6,
+            "tail": 1535
+          },
+          {
+            "output": 34749,
+            "duration": 59926858,
+            "speed": 579.8568648468104,
+            "p95First": 139.067,
+            "p95End": 174.863,
+            "peakQueue": 2,
+            "tail": 1535
+          }
+        ],
+        "speedChange": 0,
+        "firstChange": 0,
+        "endChange": -4.239000000000004,
+        "firstBetter": false,
+        "faster": false,
+        "slower": false
+      }
+    }
+  }
+}

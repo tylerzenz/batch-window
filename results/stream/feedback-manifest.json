@@ -1,0 +1,8 @@
+{
+  "research/feedback/run.mjs": "f7dc54cc14a392f8405f2ffefccb963204b18970720c2b64e753251197f3d2e2",
+  "research/feedback/protocol.md": "df22bccf309b2a3b0114f5f6d774aeda41ac33b08cd2dcb1924bf92f8079e4d0",
+  "src/stream/feedback.mjs": "b98954ac028cf41d9fd16c9412bbcbd876038bf9f88883c2d13b871fcb96fdd3",
+  "results/stream/feedback.json": "dc29e4ceaf054d1c4785615d209aed282710f40386beeaca76ceaf5044cd7476",
+  "results/stream/windows.csv": "b9ebff59a871f10e266db0b5e844128246dd39bb0a8f935619538d630ae88fcf",
+  "results/stream/manifest.json": "bf7457b660276f1522b545cd18a51273c04cc833b47f42c0558bb8fcbaa156d7"
+}

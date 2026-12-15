@@ -6,3 +6,7 @@ if [ -x "$runtime/bin/node" ]; then
   export NODE_PATH="$runtime/node_modules"
 fi
 node tests/ui.cjs
+node tests/decisions.cjs
+node tests/drift.cjs
+node tests/calibration.cjs
+node tests/memory.cjs

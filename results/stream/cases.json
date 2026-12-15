@@ -1,0 +1,1734 @@
+{
+  "sweep": [
+    {
+      "budget": 0,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11323
+    },
+    {
+      "budget": 1,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11325
+    },
+    {
+      "budget": 2,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11325
+    },
+    {
+      "budget": 3,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11325
+    },
+    {
+      "budget": 4,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11325
+    },
+    {
+      "budget": 5,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11325
+    },
+    {
+      "budget": 6,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11325
+    },
+    {
+      "budget": 7,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11325
+    },
+    {
+      "budget": 8,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11325
+    },
+    {
+      "budget": 9,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11325
+    },
+    {
+      "budget": 10,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11325
+    },
+    {
+      "budget": 11,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11325
+    },
+    {
+      "budget": 12,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11325
+    },
+    {
+      "budget": 13,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11325
+    },
+    {
+      "budget": 14,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11327
+    },
+    {
+      "budget": 15,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11327
+    },
+    {
+      "budget": 16,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11327
+    },
+    {
+      "budget": 17,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11329
+    },
+    {
+      "budget": 18,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11329
+    },
+    {
+      "budget": 19,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11329
+    },
+    {
+      "budget": 20,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11329
+    },
+    {
+      "budget": 21,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11329
+    },
+    {
+      "budget": 22,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11329
+    },
+    {
+      "budget": 23,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11329
+    },
+    {
+      "budget": 24,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11329
+    },
+    {
+      "budget": 25,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11329
+    },
+    {
+      "budget": 26,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11329
+    },
+    {
+      "budget": 27,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11329
+    },
+    {
+      "budget": 28,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11329
+    },
+    {
+      "budget": 29,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11329
+    },
+    {
+      "budget": 30,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11331
+    },
+    {
+      "budget": 31,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11331
+    },
+    {
+      "budget": 32,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11331
+    },
+    {
+      "budget": 33,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11333
+    },
+    {
+      "budget": 34,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11333
+    },
+    {
+      "budget": 35,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11333
+    },
+    {
+      "budget": 36,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11333
+    },
+    {
+      "budget": 37,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11333
+    },
+    {
+      "budget": 38,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11333
+    },
+    {
+      "budget": 39,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11333
+    },
+    {
+      "budget": 40,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11333
+    },
+    {
+      "budget": 41,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11333
+    },
+    {
+      "budget": 42,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11333
+    },
+    {
+      "budget": 43,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11333
+    },
+    {
+      "budget": 44,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11333
+    },
+    {
+      "budget": 45,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11333
+    },
+    {
+      "budget": 46,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11335
+    },
+    {
+      "budget": 47,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11335
+    },
+    {
+      "budget": 48,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11335
+    },
+    {
+      "budget": 49,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11337
+    },
+    {
+      "budget": 50,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11337
+    },
+    {
+      "budget": 51,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11337
+    },
+    {
+      "budget": 52,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11337
+    },
+    {
+      "budget": 53,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11337
+    },
+    {
+      "budget": 54,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11337
+    },
+    {
+      "budget": 55,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11337
+    },
+    {
+      "budget": 56,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11337
+    },
+    {
+      "budget": 57,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11337
+    },
+    {
+      "budget": 58,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11337
+    },
+    {
+      "budget": 59,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11337
+    },
+    {
+      "budget": 60,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11337
+    },
+    {
+      "budget": 61,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11337
+    },
+    {
+      "budget": 62,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11339
+    },
+    {
+      "budget": 63,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11339
+    },
+    {
+      "budget": 64,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11339
+    },
+    {
+      "budget": 65,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11341
+    },
+    {
+      "budget": 66,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11341
+    },
+    {
+      "budget": 67,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11341
+    },
+    {
+      "budget": 68,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11341
+    },
+    {
+      "budget": 69,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11341
+    },
+    {
+      "budget": 70,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11341
+    },
+    {
+      "budget": 71,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11341
+    },
+    {
+      "budget": 72,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11341
+    },
+    {
+      "budget": 73,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11341
+    },
+    {
+      "budget": 74,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11341
+    },
+    {
+      "budget": 75,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11341
+    },
+    {
+      "budget": 76,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11341
+    },
+    {
+      "budget": 77,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11319
+    },
+    {
+      "budget": 78,
+      "good": 5,
+      "stalls": 0,
+      "duration": 11319
+    },
+    {
+      "budget": 79,
+      "good": 5,
+      "stalls": 0,
+      "duration": 11319
+    },
+    {
+      "budget": 80,
+      "good": 5,
+      "stalls": 0,
+      "duration": 11319
+    },
+    {
+      "budget": 81,
+      "good": 5,
+      "stalls": 0,
+      "duration": 11321
+    },
+    {
+      "budget": 82,
+      "good": 5,
+      "stalls": 0,
+      "duration": 11321
+    },
+    {
+      "budget": 83,
+      "good": 5,
+      "stalls": 0,
+      "duration": 11321
+    },
+    {
+      "budget": 84,
+      "good": 5,
+      "stalls": 0,
+      "duration": 11321
+    },
+    {
+      "budget": 85,
+      "good": 5,
+      "stalls": 0,
+      "duration": 11321
+    },
+    {
+      "budget": 86,
+      "good": 5,
+      "stalls": 0,
+      "duration": 11321
+    },
+    {
+      "budget": 87,
+      "good": 5,
+      "stalls": 0,
+      "duration": 11321
+    },
+    {
+      "budget": 88,
+      "good": 5,
+      "stalls": 0,
+      "duration": 11321
+    },
+    {
+      "budget": 89,
+      "good": 5,
+      "stalls": 0,
+      "duration": 11321
+    },
+    {
+      "budget": 90,
+      "good": 5,
+      "stalls": 0,
+      "duration": 11321
+    },
+    {
+      "budget": 91,
+      "good": 5,
+      "stalls": 0,
+      "duration": 11321
+    },
+    {
+      "budget": 92,
+      "good": 5,
+      "stalls": 0,
+      "duration": 11321
+    },
+    {
+      "budget": 93,
+      "good": 5,
+      "stalls": 0,
+      "duration": 11321
+    },
+    {
+      "budget": 94,
+      "good": 5,
+      "stalls": 0,
+      "duration": 11321
+    },
+    {
+      "budget": 95,
+      "good": 5,
+      "stalls": 0,
+      "duration": 11321
+    },
+    {
+      "budget": 96,
+      "good": 5,
+      "stalls": 0,
+      "duration": 11321
+    },
+    {
+      "budget": 97,
+      "good": 5,
+      "stalls": 0,
+      "duration": 11323
+    },
+    {
+      "budget": 98,
+      "good": 5,
+      "stalls": 0,
+      "duration": 11323
+    },
+    {
+      "budget": 99,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11323
+    },
+    {
+      "budget": 100,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11323
+    },
+    {
+      "budget": 101,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11323
+    },
+    {
+      "budget": 102,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11323
+    },
+    {
+      "budget": 103,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11323
+    },
+    {
+      "budget": 104,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11323
+    },
+    {
+      "budget": 105,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11323
+    },
+    {
+      "budget": 106,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11323
+    },
+    {
+      "budget": 107,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11323
+    },
+    {
+      "budget": 108,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11323
+    },
+    {
+      "budget": 109,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11323
+    },
+    {
+      "budget": 110,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11323
+    },
+    {
+      "budget": 111,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11323
+    },
+    {
+      "budget": 112,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11323
+    },
+    {
+      "budget": 113,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11325
+    },
+    {
+      "budget": 114,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11325
+    },
+    {
+      "budget": 115,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11325
+    },
+    {
+      "budget": 116,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11325
+    },
+    {
+      "budget": 117,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11325
+    },
+    {
+      "budget": 118,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11325
+    },
+    {
+      "budget": 119,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11325
+    },
+    {
+      "budget": 120,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11325
+    },
+    {
+      "budget": 121,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11325
+    },
+    {
+      "budget": 122,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11325
+    },
+    {
+      "budget": 123,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11325
+    },
+    {
+      "budget": 124,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11325
+    },
+    {
+      "budget": 125,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11325
+    },
+    {
+      "budget": 126,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11325
+    },
+    {
+      "budget": 127,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11325
+    },
+    {
+      "budget": 128,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11325
+    },
+    {
+      "budget": 129,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11327
+    },
+    {
+      "budget": 130,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11327
+    },
+    {
+      "budget": 131,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11327
+    },
+    {
+      "budget": 132,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11327
+    },
+    {
+      "budget": 133,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11327
+    },
+    {
+      "budget": 134,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11327
+    },
+    {
+      "budget": 135,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11327
+    },
+    {
+      "budget": 136,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11327
+    },
+    {
+      "budget": 137,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11327
+    },
+    {
+      "budget": 138,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11327
+    },
+    {
+      "budget": 139,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11327
+    },
+    {
+      "budget": 140,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11327
+    },
+    {
+      "budget": 141,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11327
+    },
+    {
+      "budget": 142,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11327
+    },
+    {
+      "budget": 143,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11327
+    },
+    {
+      "budget": 144,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11327
+    },
+    {
+      "budget": 145,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11329
+    },
+    {
+      "budget": 146,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11329
+    },
+    {
+      "budget": 147,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11329
+    },
+    {
+      "budget": 148,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11329
+    },
+    {
+      "budget": 149,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11329
+    },
+    {
+      "budget": 150,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11329
+    },
+    {
+      "budget": 151,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11329
+    },
+    {
+      "budget": 152,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11329
+    },
+    {
+      "budget": 153,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11329
+    },
+    {
+      "budget": 154,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11329
+    },
+    {
+      "budget": 155,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11329
+    },
+    {
+      "budget": 156,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11329
+    },
+    {
+      "budget": 157,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11329
+    },
+    {
+      "budget": 158,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11329
+    },
+    {
+      "budget": 159,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11329
+    },
+    {
+      "budget": 160,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11329
+    },
+    {
+      "budget": 161,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11331
+    },
+    {
+      "budget": 162,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11331
+    },
+    {
+      "budget": 163,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11331
+    },
+    {
+      "budget": 164,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11331
+    },
+    {
+      "budget": 165,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11331
+    },
+    {
+      "budget": 166,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11331
+    },
+    {
+      "budget": 167,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11331
+    },
+    {
+      "budget": 168,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11331
+    },
+    {
+      "budget": 169,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11331
+    },
+    {
+      "budget": 170,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11331
+    },
+    {
+      "budget": 171,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11331
+    },
+    {
+      "budget": 172,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11331
+    },
+    {
+      "budget": 173,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11331
+    },
+    {
+      "budget": 174,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11331
+    },
+    {
+      "budget": 175,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11331
+    },
+    {
+      "budget": 176,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11309
+    },
+    {
+      "budget": 177,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11309
+    },
+    {
+      "budget": 178,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11309
+    },
+    {
+      "budget": 179,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11309
+    },
+    {
+      "budget": 180,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11309
+    },
+    {
+      "budget": 181,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11309
+    },
+    {
+      "budget": 182,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11309
+    },
+    {
+      "budget": 183,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11309
+    },
+    {
+      "budget": 184,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11309
+    },
+    {
+      "budget": 185,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11309
+    },
+    {
+      "budget": 186,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11309
+    },
+    {
+      "budget": 187,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11309
+    },
+    {
+      "budget": 188,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11309
+    },
+    {
+      "budget": 189,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11309
+    },
+    {
+      "budget": 190,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11309
+    },
+    {
+      "budget": 191,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11309
+    },
+    {
+      "budget": 192,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11309
+    },
+    {
+      "budget": 193,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11309
+    },
+    {
+      "budget": 194,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11309
+    },
+    {
+      "budget": 195,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11309
+    },
+    {
+      "budget": 196,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11309
+    },
+    {
+      "budget": 197,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11309
+    },
+    {
+      "budget": 198,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11309
+    },
+    {
+      "budget": 199,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11309
+    },
+    {
+      "budget": 200,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11309
+    },
+    {
+      "budget": 201,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11309
+    },
+    {
+      "budget": 202,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11309
+    },
+    {
+      "budget": 203,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11309
+    },
+    {
+      "budget": 204,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11309
+    },
+    {
+      "budget": 205,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11309
+    },
+    {
+      "budget": 206,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11309
+    },
+    {
+      "budget": 207,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11309
+    },
+    {
+      "budget": 208,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11309
+    },
+    {
+      "budget": 209,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11309
+    },
+    {
+      "budget": 210,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11309
+    },
+    {
+      "budget": 211,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11309
+    },
+    {
+      "budget": 212,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11309
+    },
+    {
+      "budget": 213,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11309
+    },
+    {
+      "budget": 214,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11309
+    },
+    {
+      "budget": 215,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11309
+    },
+    {
+      "budget": 216,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11309
+    },
+    {
+      "budget": 217,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11309
+    },
+    {
+      "budget": 218,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11309
+    },
+    {
+      "budget": 219,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11309
+    },
+    {
+      "budget": 220,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11309
+    },
+    {
+      "budget": 221,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11309
+    },
+    {
+      "budget": 222,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11309
+    },
+    {
+      "budget": 223,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11309
+    },
+    {
+      "budget": 224,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11309
+    },
+    {
+      "budget": 225,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11309
+    },
+    {
+      "budget": 226,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11309
+    },
+    {
+      "budget": 227,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11309
+    },
+    {
+      "budget": 228,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11309
+    },
+    {
+      "budget": 229,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11309
+    },
+    {
+      "budget": 230,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11309
+    },
+    {
+      "budget": 231,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11309
+    },
+    {
+      "budget": 232,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11309
+    },
+    {
+      "budget": 233,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11309
+    },
+    {
+      "budget": 234,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11309
+    },
+    {
+      "budget": 235,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11309
+    },
+    {
+      "budget": 236,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11309
+    },
+    {
+      "budget": 237,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11309
+    },
+    {
+      "budget": 238,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11309
+    },
+    {
+      "budget": 239,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11309
+    },
+    {
+      "budget": 240,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11309
+    },
+    {
+      "budget": 241,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11309
+    },
+    {
+      "budget": 242,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11309
+    },
+    {
+      "budget": 243,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11309
+    },
+    {
+      "budget": 244,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11309
+    },
+    {
+      "budget": 245,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11309
+    },
+    {
+      "budget": 246,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11309
+    },
+    {
+      "budget": 247,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11309
+    },
+    {
+      "budget": 248,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11309
+    },
+    {
+      "budget": 249,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11309
+    },
+    {
+      "budget": 250,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11309
+    },
+    {
+      "budget": 251,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11309
+    },
+    {
+      "budget": 252,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11309
+    },
+    {
+      "budget": 253,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11309
+    },
+    {
+      "budget": 254,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11309
+    },
+    {
+      "budget": 255,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11309
+    },
+    {
+      "budget": 256,
+      "good": 1,
+      "stalls": 4,
+      "duration": 11309
+    }
+  ],
+  "examples": {
+    "primary": {
+      "seed": 2300404,
+      "kind": 0,
+      "changed": [
+        {
+          "id": 18,
+          "prompt": 16,
+          "wait": [
+            18749,
+            22021
+          ],
+          "first": [
+            21940,
+            24811
+          ]
+        }
+      ],
+      "tests": 184,
+      "jobs": [
+        {
+          "id": 0,
+          "arrival": 0,
+          "prompt": 83,
+          "limit": 128,
+          "length": 121
+        },
+        {
+          "id": 1,
+          "arrival": 15627,
+          "prompt": 118,
+          "limit": 128,
+          "length": 94
+        },
+        {
+          "id": 2,
+          "arrival": 16313,
+          "prompt": 16,
+          "limit": 128,
+          "length": 85
+        },
+        {
+          "id": 3,
+          "arrival": 25730,
+          "prompt": 67,
+          "limit": 128,
+          "length": 49
+        },
+        {
+          "id": 4,
+          "arrival": 60329,
+          "prompt": 230,
+          "limit": 128,
+          "length": 65
+        },
+        {
+          "id": 5,
+          "arrival": 63317,
+          "prompt": 293,
+          "limit": 128,
+          "length": 58
+        },
+        {
+          "id": 6,
+          "arrival": 75290,
+          "prompt": 224,
+          "limit": 128,
+          "length": 18
+        },
+        {
+          "id": 7,
+          "arrival": 76358,
+          "prompt": 17,
+          "limit": 128,
+          "length": 110
+        },
+        {
+          "id": 8,
+          "arrival": 81870,
+          "prompt": 98,
+          "limit": 128,
+          "length": 58
+        },
+        {
+          "id": 9,
+          "arrival": 91199,
+          "prompt": 507,
+          "limit": 128,
+          "length": 72
+        },
+        {
+          "id": 10,
+          "arrival": 98686,
+          "prompt": 16,
+          "limit": 128,
+          "length": 15
+        }
+      ],
+      "fixed": 10,
+      "adaptive": 9
+    },
+    "shift": {
+      "seed": 2400085,
+      "kind": 5,
+      "changed": [
+        {
+          "id": 8,
+          "prompt": 31,
+          "wait": [
+            20439,
+            23197
+          ],
+          "first": [
+            23177,
+            25941
+          ]
+        }
+      ],
+      "tests": 256,
+      "jobs": [
+        {
+          "id": 0,
+          "arrival": 0,
+          "prompt": 17,
+          "limit": 128,
+          "length": 36
+        },
+        {
+          "id": 1,
+          "arrival": 2556,
+          "prompt": 23,
+          "limit": 128,
+          "length": 51
+        },
+        {
+          "id": 2,
+          "arrival": 5324,
+          "prompt": 412,
+          "limit": 128,
+          "length": 97
+        },
+        {
+          "id": 3,
+          "arrival": 8985,
+          "prompt": 24,
+          "limit": 128,
+          "length": 30
+        },
+        {
+          "id": 4,
+          "arrival": 10727,
+          "prompt": 226,
+          "limit": 128,
+          "length": 42
+        },
+        {
+          "id": 5,
+          "arrival": 16199,
+          "prompt": 50,
+          "limit": 128,
+          "length": 41
+        },
+        {
+          "id": 6,
+          "arrival": 19928,
+          "prompt": 25,
+          "limit": 128,
+          "length": 40
+        },
+        {
+          "id": 7,
+          "arrival": 21579,
+          "prompt": 270,
+          "limit": 128,
+          "length": 71
+        },
+        {
+          "id": 8,
+          "arrival": 28772,
+          "prompt": 127,
+          "limit": 128,
+          "length": 25
+        }
+      ],
+      "fixed": 9,
+      "adaptive": 8
+    }
+  }
+}

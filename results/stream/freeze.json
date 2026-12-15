@@ -1,0 +1,33 @@
+{
+  "chosen": {
+    "adaptive": {
+      "order": "short",
+      "scope": "eligible",
+      "reserve": 0,
+      "cap": 256
+    },
+    "fixed": {
+      "order": "share",
+      "cap": 48
+    },
+    "strong": {
+      "order": "short",
+      "cap": 48
+    }
+  },
+  "runs": 10752,
+  "rejected": [],
+  "hashes": {
+    "src/stream/engine.mjs": "9675084e88618b117e242f6c0aa061b2429cb485d61cfc6bfda73da73fb9cdd7",
+    "src/stream/policy.mjs": "6e928ffb06f9d590833332505a47522ed1314735a11fb9bf3be07cf0c46fee01",
+    "src/stream/traffic.mjs": "77125636253a43057d6cf6ba7239129334527ac9508685e464527e67f1d720db",
+    "src/stream/metrics.mjs": "644bca53ae270e4ba51163a3f459071f1b08d5d25487c97bf9ff668d6a00d706",
+    "src/workloads.mjs": "7bcf32d6d98e6a307b596cd8348cdf2eab6c7c8b40d5e3a5d04141f5da96bf9b",
+    "src/metrics.mjs": "b06b977d53f30497a2e2cf5325c3090daffa1956d9f1fd5b2ea6468ae06467ce",
+    "research/stream/protocol.md": "b2ef986601becad5a7fd72323ad3839cec29094a6cdb97afa6e7a4c442090842",
+    "research/stream/common.mjs": "54db4ca1dc8f236040e376d6d88a62dcaa69c824c7e58dc3f7b1fe6511bdb6bd",
+    "research/stream/select.mjs": "355bab4d841b927be6d2a894db8e405384dcc84c1b1192a490de8bc6e3ca4318",
+    "research/stream/evaluate.mjs": "ed1bf1ec8334ea2cbec701a39e7d0cb140df99453d7b54cd595f4b5770cec83f",
+    "results/stream/search.json": "7934e82d5e6705f51e6328389b63ad3241515fbe1ce86a3d91a2c17910e6f110"
+  }
+}

@@ -9,6 +9,11 @@ import {$,icon,range,value,dot,modal,download,fmt,percent,palette,randomSeed,tip
 import {benchPage} from './bench.mjs';
 import {tokenPage} from './tokens.mjs';
 import {findingsPage} from './findings.mjs';
+import {decisionPage} from './stream.mjs';
+import {driftPage} from './drift.mjs';
+
+import {memoryPage} from './memory.mjs';
+import {calibrationPage} from './calibration.mjs';
 
 const presets=[
   {title:'The burst win',note:'Hybrid halves misses at the same busy time. Both workers finish at 511 ms.',kind:2,seed:300634},
@@ -40,6 +45,10 @@ function setPage(page) {
   });
   if (page==='bench') benchPage(load);
   if (page==='tokens') cleanup=tokenPage();
+  if (page==='decisions') cleanup=decisionPage();
+  if (page==='drift') cleanup=driftPage();
+  if (page==='memory') cleanup=memoryPage();
+  if (page==='calibration') cleanup=calibrationPage();
   if (page==='findings') findingsPage(load);
   if (page==='replay' && state) draw();
   window.scrollTo(0,0);
@@ -230,8 +239,9 @@ $('export').onclick=()=>download('batch-window-'+(state.seed??'custom')+'.json',
 $('explainLog').onclick=()=>modal('The cost of a decision','<p>After a run, a separate solver checks every possible batch size at each step using the complete trace. It finds the fewest late requests still achievable.</p><p><b>Added misses</b> counts how much that minimum rises after a dispatch or wait. The sum equals the final misses minus the offline minimum. These are lost opportunities. The late response itself can come much later.</p><p>The scheduler never sees these calculations. Select any timestamp to replay from that point.</p>');
 $('help').onclick=()=>modal('How it works',`<p><b>Replay</b> runs two policies on the same arrivals. Each gets one FIFO worker, up to eight requests per batch, and a service time of 8 + 3 × batch size in milliseconds. At exactly the deadline a response is still on time.</p>
 <p>The chart starts with the full trace visible. Press Space to play. Drag the time bar or select a batch to seek. Hover over a point for its latency. Select <b>Custom rule</b> for scheduler B to adjust cap and wait.</p>
-<p><b>Benchmarks</b> compares frozen algorithms. <b>Token lab</b> is a separate, illustrative GPU model. <b>Findings</b> includes the audit and a two-future experiment.</p>
-<p>All timings are simulated. No network requests, hardware tests or model serving.</p>`);
+<p><b>Decisions</b> lets you change one prompt allocation and replay the same stream. <b>Benchmarks</b> compares frozen algorithms. <b>Token lab</b> is a separate, illustrative GPU model. <b>Findings</b> includes the audit and a two-future experiment.</p>
+<p><b>Memory</b> compares KV cache policies on the same requests. Choose a run, scrub to a shortage, then change which reply gives up its pages. Every replay uses synthetic service times.</p>
+<p><b>Drift</b> changes prompt execution time while replies are streaming. <b>Token lab</b> also accepts an Azure workload sample and local CSV files. <b>Calibration</b> replays measured times from one CPU block inside a simulated queue. GPU timings are synthetic. The browser runs offline.</p>`);
 $('close').onclick=()=>$('modal').close();
 $('modal').onclick=e=>{if(e.target===$('modal')) {
   const b=e.target.getBoundingClientRect();
@@ -245,4 +255,13 @@ document.addEventListener('keydown',e=>{
 window.addEventListener('resize',()=>tip());
 new ResizeObserver(draw).observe($('latency'));
 load();
-
+if(location.hash==='#decisions') setPage('decisions');
+if(location.hash==='#drift') setPage('drift');
+if(location.hash==='#memory'){
+  setPage('memory');
+  requestAnimationFrame(()=>window.scrollTo(0,0));
+}
+if(location.hash==='#calibration'){
+  setPage('calibration');
+  requestAnimationFrame(()=>window.scrollTo(0,0));
+}

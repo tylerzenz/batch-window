@@ -1,0 +1,115 @@
+const {chromium}=require('playwright-core');
+const assert=require('node:assert/strict');
+const fs=require('node:fs');
+const {resolve}=require('node:path');
+const {pathToFileURL}=require('node:url');
+const out=resolve('build/memory/ui');
+fs.mkdirSync(out,{recursive:true});
+process.env.TMPDIR=out;
+(async()=>{
+  const browser=await chromium.launch({channel:'chrome',headless:true,args:['--disable-background-networking']});
+  try{
+    const page=await browser.newPage({offline:true,viewport:{width:1440,height:1050}});
+    page.setDefaultTimeout(6000);
+    const errors=[];
+    page.on('pageerror',e=>{errors.push(e.message);console.error(e.message);});
+    page.on('request',r=>{if(/^https?:/.test(r.url()))errors.push(r.url());});
+    const el=id=>page.locator('#'+id),txt=id=>el(id).innerText();
+    const shot=name=>page.screenshot({path:resolve(out,name+'.png')});
+    const goto=process.argv.includes('--release')?'dist/lab.html':'index.html';
+    await page.goto(pathToFileURL(resolve(goto)).href+'#memory');
+    await page.waitForSelector('#mMap button');
+    const click=id=>el(id).click();
+    const pick=(id,val)=>el(id).selectOption(String(val));
+    await page.evaluate(()=>document.fonts.ready);
+    await shot('replay');
+    assert.match(await txt('mStory'),/11\.11 ms/);
+    assert.match(await txt('mEvent'),/Evicted #12/);
+    assert.match(await txt('mNumber'),/69 \/ 172/);
+    assert.match(await txt('mRunA'),/12\/12/);
+    assert.match(await txt('mRunB'),/11\/12/);
+    assert.equal(await page.locator('#mMap button').count(),41);
+    await click('mPrev');
+    assert.equal(await page.locator('#mMap .m-multi').count(),6);
+    await shot('shared');
+    await page.locator('#mMap .m-multi').first().click();
+    assert.match(await txt('mPageNote'),/prefix/);
+    await page.locator('#mActive button').last().click();
+    assert.equal(await el('mJob').inputValue(),'11');
+    await click('mNext');await click('mRecovery');
+    assert.match(await txt('mEvent'),/40 rebuilt/);
+    await click('mGap');
+    assert.match(await txt('mEvent'),/Late gap for #12/);
+    await click('mRunA');
+    assert.equal(await page.locator('#mMap button').count(),40);
+    assert.ok(await el('mFault').isDisabled());
+    await page.click('[data-follow="B"]');
+    assert.match(await txt('mEvent'),/Admitted #12/);
+    await click('mRestart');await pick('mSpeed',55);
+    await click('mPlay');await page.waitForFunction(()=>Number(document.getElementById('mStep').value)>1);
+    await click('mPlay');await el('mStep').fill('68');
+    assert.match(await txt('mEvent'),/Evicted #12/);
+    await pick('mCase','branch');
+    assert.match(await txt('mEvent'),/Evicted #21/);
+    await page.click('[data-evict="16"]');
+    assert.match(await txt('mRunB'),/22\/32/);
+    assert.match(await txt('mRunA'),/20\/32/);
+    assert.match(await txt('mEvent'),/Evicted #17/);
+    const [file]=await Promise.all([page.waitForEvent('download'),click('mExport')]);
+    const rows=fs.readFileSync(await file.path(),'utf8').trim().split('\n');
+    assert.equal(rows.length,441);
+    assert.equal(rows[114].split(',')[21],'21');
+    assert.equal(rows[334].split(',')[21],'17');
+    await click('mUndo');assert.match(await txt('mRunB'),/20\/32/);
+    await pick('mCase','reuse');
+    assert.match(await txt('mRunB'),/32\/32/);
+    assert.match(await txt('mRunA'),/10\/32/);
+    await click('mReuse');await click('mPlot');
+    await pick('mCase','shift');
+    await el('mPagesB').fill('35');
+    await pick('mSize',8);
+    await pick('mPolicyA','prefix');await pick('mPolicyB','fixed');await pick('mCost',3);
+    await el('mPagesB').fill('128');assert.equal(await page.locator('#mMap button').count(),128);
+    await page.click('#mInputs summary');await click('mKeep');
+    await click('mRandom');await pick('mRegime',5);
+    await el('mSeed').fill('23000011');await el('mSeed').press('Enter');await el('mSeed').blur();
+    assert.equal(await el('mSeed').inputValue(),'23000011');
+    await click('mReset');assert.match(await txt('mStory'),/reuse dries up/);
+    await pick('mCase','page');
+    assert.match(await txt('mTest'),/5,297 vs 5,234/);
+    assert.match(await txt('mImpact'),/40 of 56/);
+    await click('mGain');assert.match(await txt('mStory'),/#17 gained a pass/);
+    assert.equal(await el('mJob').inputValue(),'16');
+    await click('mLoss');assert.match(await txt('mStory'),/#26 lost a pass/);
+    assert.match(await txt('mEvent'),/Evicted #26/);
+    await click('mReset');assert.match(await txt('mStory'),/#26 lost a pass/);
+    await page.click('[data-cell="0-2"]');assert.match(await txt('mTest'),/4,480 vs 5,234/);
+    await page.click('[data-cell="2-2"]');
+    await pick('mMix','shift');assert.match(await txt('mTest'),/1,470 vs 1,639/);
+    await el('mEvidence').scrollIntoViewIfNeeded();await shot('pressure');
+    assert.match(await txt('mImpact'),/176 of 182/);
+    await click('mLoss');assert.match(await txt('mStory'),/#7 lost a pass/);
+    await click('mGain');assert.match(await txt('mStory'),/#11 gained a pass/);
+    await pick('mCase','page');
+    for(const width of [320,360,390,445,550,570,620,621,720,790,820,900,901,950,956,1041,1189,1191,1270,1415,1421,1471,1540]){
+      await page.setViewportSize({width,height:980});
+      await page.evaluate(()=>new Promise(done=>requestAnimationFrame(()=>requestAnimationFrame(done))));
+      const measures=await page.evaluate(()=>({
+        width:document.documentElement.scrollWidth,
+        clipped:[...document.querySelectorAll('nav button,#mHeat button,#mMap button,.m-duel button')].filter(b=>b.scrollWidth>b.clientWidth+2).map(b=>b.textContent)
+      }));
+      if(width===390||width===956||width===320){
+        await page.evaluate(()=>window.scrollTo(0,0));await shot('map-'+width);
+        await el('mEvidence').scrollIntoViewIfNeeded();await shot('heat-'+width);
+      }
+      assert.ok(measures.width<=width,JSON.stringify({width,measures}));
+      assert.deepEqual(measures.clipped,[],'Overflow at '+width);
+    }
+    await page.click('[data-page="calibration"]');
+    assert.match(await page.locator('.m-transfer').innerText(),/28\.52%/);
+    await page.click('[data-page="memory"]');
+    assert.match(await txt('mEvent'),/Evicted #12/);
+    assert.deepEqual(errors,[]);
+    console.log('Memory replay, branch and undo, allocation map, pressure controls, CSV, transfer and 23 layout widths passed.');
+  }finally{await browser.close();}
+})().catch(e=>{console.error(e);process.exitCode=1;});

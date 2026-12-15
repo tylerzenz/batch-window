@@ -1,0 +1,1208 @@
+{
+  "screen": [
+    {
+      "rule": {
+        "order": "short",
+        "scope": "eligible",
+        "reserve": 0,
+        "cap": 256
+      },
+      "good": 1870,
+      "sumFirst": 118258227,
+      "duration": 44648062,
+      "stalled": 572,
+      "slow": 1202,
+      "p95First": 89.33327083333333,
+      "p95Gap": 1.9335,
+      "throughput": 3120.5833749290173
+    },
+    {
+      "rule": {
+        "order": "short",
+        "scope": "all",
+        "reserve": 0,
+        "cap": 256
+      },
+      "good": 1867,
+      "sumFirst": 122663125,
+      "duration": 45058488,
+      "stalled": 0,
+      "slow": 1205,
+      "p95First": 93.33635416666667,
+      "p95Gap": 1.79790625,
+      "throughput": 3092.1587959187623
+    },
+    {
+      "rule": {
+        "order": "short",
+        "scope": "eligible",
+        "reserve": 0,
+        "cap": 128
+      },
+      "good": 1853,
+      "sumFirst": 121443235,
+      "duration": 44893028,
+      "stalled": 615,
+      "slow": 1219,
+      "p95First": 91.91994791666667,
+      "p95Gap": 1.8833125,
+      "throughput": 3103.555411766834
+    },
+    {
+      "rule": {
+        "order": "short",
+        "scope": "all",
+        "reserve": 0,
+        "cap": 128
+      },
+      "good": 1847,
+      "sumFirst": 123743452,
+      "duration": 45100870,
+      "stalled": 0,
+      "slow": 1225,
+      "p95First": 94.0075,
+      "p95Gap": 1.7979166666666668,
+      "throughput": 3089.25304545123
+    },
+    {
+      "rule": {
+        "order": "fifo",
+        "scope": "eligible",
+        "reserve": 0,
+        "cap": 256
+      },
+      "good": 1844,
+      "sumFirst": 120937512,
+      "duration": 44643048,
+      "stalled": 581,
+      "slow": 1228,
+      "p95First": 89.67904166666668,
+      "p95Gap": 1.9167083333333332,
+      "throughput": 3120.933857383573
+    },
+    {
+      "rule": {
+        "order": "aging",
+        "scope": "eligible",
+        "reserve": 0,
+        "cap": 256
+      },
+      "good": 1831,
+      "sumFirst": 119694778,
+      "duration": 44623656,
+      "stalled": 573,
+      "slow": 1241,
+      "p95First": 89.90985416666668,
+      "p95Gap": 1.9266145833333332,
+      "throughput": 3122.290114463055
+    },
+    {
+      "rule": {
+        "order": "fifo",
+        "scope": "all",
+        "reserve": 0,
+        "cap": 256
+      },
+      "good": 1830,
+      "sumFirst": 126418074,
+      "duration": 45074234,
+      "stalled": 0,
+      "slow": 1242,
+      "p95First": 94.4171875,
+      "p95Gap": 1.7976145833333332,
+      "throughput": 3091.0785971426603
+    },
+    {
+      "rule": {
+        "order": "short",
+        "scope": "eligible",
+        "reserve": 100,
+        "cap": 256
+      },
+      "good": 1827,
+      "sumFirst": 120642484,
+      "duration": 44738172,
+      "stalled": 619,
+      "slow": 1245,
+      "p95First": 90.88914583333333,
+      "p95Gap": 1.86853125,
+      "throughput": 3114.2980093151773
+    },
+    {
+      "rule": {
+        "order": "aging",
+        "scope": "all",
+        "reserve": 0,
+        "cap": 256
+      },
+      "good": 1820,
+      "sumFirst": 125077903,
+      "duration": 45055284,
+      "stalled": 0,
+      "slow": 1252,
+      "p95First": 94.55334375,
+      "p95Gap": 1.79778125,
+      "throughput": 3092.378687480918
+    },
+    {
+      "rule": {
+        "order": "short",
+        "scope": "all",
+        "reserve": 100,
+        "cap": 256
+      },
+      "good": 1819,
+      "sumFirst": 126558178,
+      "duration": 45288790,
+      "stalled": 0,
+      "slow": 1253,
+      "p95First": 96.2399375,
+      "p95Gap": 1.69834375,
+      "throughput": 3076.4345878969166
+    },
+    {
+      "rule": {
+        "order": "fifo",
+        "scope": "eligible",
+        "reserve": 0,
+        "cap": 128
+      },
+      "good": 1816,
+      "sumFirst": 125015314,
+      "duration": 44901452,
+      "stalled": 614,
+      "slow": 1256,
+      "p95First": 92.69190625,
+      "p95Gap": 1.8843854166666667,
+      "throughput": 3102.9731510687
+    },
+    {
+      "rule": {
+        "order": "short",
+        "scope": "eligible",
+        "reserve": 100,
+        "cap": 128
+      },
+      "good": 1815,
+      "sumFirst": 123982540,
+      "duration": 44995042,
+      "stalled": 652,
+      "slow": 1257,
+      "p95First": 93.65061458333332,
+      "p95Gap": 1.8202708333333333,
+      "throughput": 3096.518945354024
+    },
+    {
+      "rule": {
+        "order": "share",
+        "scope": "eligible",
+        "reserve": 0,
+        "cap": 256
+      },
+      "good": 1814,
+      "sumFirst": 122325830,
+      "duration": 44762148,
+      "stalled": 599,
+      "slow": 1258,
+      "p95First": 91.06482291666667,
+      "p95Gap": 1.93725,
+      "throughput": 3112.6298943473403
+    },
+    {
+      "rule": {
+        "order": "fifo",
+        "scope": "all",
+        "reserve": 0,
+        "cap": 128
+      },
+      "good": 1813,
+      "sumFirst": 127657013,
+      "duration": 45112942,
+      "stalled": 0,
+      "slow": 1259,
+      "p95First": 94.94789583333333,
+      "p95Gap": 1.7975520833333332,
+      "throughput": 3088.4263766260246
+    },
+    {
+      "rule": {
+        "order": "short",
+        "scope": "all",
+        "reserve": 100,
+        "cap": 128
+      },
+      "good": 1811,
+      "sumFirst": 127723381,
+      "duration": 45325414,
+      "stalled": 0,
+      "slow": 1261,
+      "p95First": 96.84132291666667,
+      "p95Gap": 1.6984479166666668,
+      "throughput": 3073.9487564305537
+    },
+    {
+      "rule": {
+        "order": "share",
+        "scope": "all",
+        "reserve": 0,
+        "cap": 256
+      },
+      "good": 1808,
+      "sumFirst": 127835570,
+      "duration": 45229850,
+      "stalled": 0,
+      "slow": 1264,
+      "p95First": 95.55986458333332,
+      "p95Gap": 1.7976979166666667,
+      "throughput": 3080.4435566335064
+    },
+    {
+      "rule": {
+        "order": "aging",
+        "scope": "eligible",
+        "reserve": 0,
+        "cap": 128
+      },
+      "good": 1806,
+      "sumFirst": 123576420,
+      "duration": 44887492,
+      "stalled": 607,
+      "slow": 1266,
+      "p95First": 92.94827083333332,
+      "p95Gap": 1.8787708333333333,
+      "throughput": 3103.938175026575
+    },
+    {
+      "rule": {
+        "order": "aging",
+        "scope": "all",
+        "reserve": 0,
+        "cap": 128
+      },
+      "good": 1801,
+      "sumFirst": 126252061,
+      "duration": 45098654,
+      "stalled": 0,
+      "slow": 1271,
+      "p95First": 95.16554166666667,
+      "p95Gap": 1.7977604166666667,
+      "throughput": 3089.4048412176558
+    },
+    {
+      "rule": {
+        "order": "fifo",
+        "scope": "eligible",
+        "reserve": 100,
+        "cap": 256
+      },
+      "good": 1791,
+      "sumFirst": 123713110,
+      "duration": 44754096,
+      "stalled": 617,
+      "slow": 1281,
+      "p95First": 91.20723958333333,
+      "p95Gap": 1.8468125,
+      "throughput": 3113.1899078019587
+    },
+    {
+      "rule": {
+        "order": "share",
+        "scope": "eligible",
+        "reserve": 0,
+        "cap": 128
+      },
+      "good": 1790,
+      "sumFirst": 126877158,
+      "duration": 45063074,
+      "stalled": 633,
+      "slow": 1282,
+      "p95First": 94.12169791666668,
+      "p95Gap": 1.8815833333333332,
+      "throughput": 3091.8441116555873
+    },
+    {
+      "rule": {
+        "order": "share",
+        "scope": "all",
+        "reserve": 0,
+        "cap": 128
+      },
+      "good": 1787,
+      "sumFirst": 129586582,
+      "duration": 45280806,
+      "stalled": 0,
+      "slow": 1285,
+      "p95First": 96.34519791666668,
+      "p95Gap": 1.7975729166666667,
+      "throughput": 3076.9770308417214
+    },
+    {
+      "rule": {
+        "order": "aging",
+        "scope": "eligible",
+        "reserve": 100,
+        "cap": 256
+      },
+      "good": 1786,
+      "sumFirst": 122394111,
+      "duration": 44749400,
+      "stalled": 609,
+      "slow": 1286,
+      "p95First": 91.81603125,
+      "p95Gap": 1.8471666666666668,
+      "throughput": 3113.51660580924
+    },
+    {
+      "rule": {
+        "order": "fifo",
+        "scope": "all",
+        "reserve": 100,
+        "cap": 256
+      },
+      "good": 1773,
+      "sumFirst": 130751649,
+      "duration": 45300950,
+      "stalled": 0,
+      "slow": 1299,
+      "p95First": 97.1036875,
+      "p95Gap": 1.69815625,
+      "throughput": 3075.608789661144
+    },
+    {
+      "rule": {
+        "order": "share",
+        "scope": "eligible",
+        "reserve": 100,
+        "cap": 256
+      },
+      "good": 1767,
+      "sumFirst": 125315215,
+      "duration": 44900158,
+      "stalled": 619,
+      "slow": 1305,
+      "p95First": 92.88195833333333,
+      "p95Gap": 1.8569583333333333,
+      "throughput": 3103.0625771962764
+    },
+    {
+      "rule": {
+        "order": "aging",
+        "scope": "all",
+        "reserve": 100,
+        "cap": 256
+      },
+      "good": 1766,
+      "sumFirst": 129374716,
+      "duration": 45288684,
+      "stalled": 0,
+      "slow": 1306,
+      "p95First": 97.50695833333333,
+      "p95Gap": 1.6982708333333332,
+      "throughput": 3076.441788416727
+    },
+    {
+      "rule": {
+        "order": "fifo",
+        "scope": "eligible",
+        "reserve": 100,
+        "cap": 128
+      },
+      "good": 1761,
+      "sumFirst": 127956623,
+      "duration": 45028220,
+      "stalled": 652,
+      "slow": 1311,
+      "p95First": 94.210625,
+      "p95Gap": 1.814,
+      "throughput": 3094.237347156961
+    },
+    {
+      "rule": {
+        "order": "aging",
+        "scope": "eligible",
+        "reserve": 100,
+        "cap": 128
+      },
+      "good": 1758,
+      "sumFirst": 126365710,
+      "duration": 45015288,
+      "stalled": 650,
+      "slow": 1314,
+      "p95First": 94.62853125,
+      "p95Gap": 1.8132395833333332,
+      "throughput": 3095.126260216307
+    },
+    {
+      "rule": {
+        "order": "share",
+        "scope": "all",
+        "reserve": 100,
+        "cap": 256
+      },
+      "good": 1755,
+      "sumFirst": 132561131,
+      "duration": 45500932,
+      "stalled": 0,
+      "slow": 1317,
+      "p95First": 98.63294791666667,
+      "p95Gap": 1.6982291666666667,
+      "throughput": 3062.0911237598384
+    },
+    {
+      "rule": {
+        "order": "aging",
+        "scope": "all",
+        "reserve": 100,
+        "cap": 128
+      },
+      "good": 1753,
+      "sumFirst": 130493791,
+      "duration": 45333168,
+      "stalled": 0,
+      "slow": 1319,
+      "p95First": 97.96241666666667,
+      "p95Gap": 1.6982604166666668,
+      "throughput": 3073.422973660257
+    },
+    {
+      "rule": {
+        "order": "fifo",
+        "scope": "all",
+        "reserve": 100,
+        "cap": 128
+      },
+      "good": 1752,
+      "sumFirst": 132089445,
+      "duration": 45348056,
+      "stalled": 0,
+      "slow": 1320,
+      "p95First": 97.6740625,
+      "p95Gap": 1.6981041666666667,
+      "throughput": 3072.4139530920575
+    },
+    {
+      "rule": {
+        "order": "share",
+        "scope": "eligible",
+        "reserve": 100,
+        "cap": 128
+      },
+      "good": 1743,
+      "sumFirst": 129801196,
+      "duration": 45198104,
+      "stalled": 666,
+      "slow": 1329,
+      "p95First": 95.88795833333333,
+      "p95Gap": 1.8244166666666668,
+      "throughput": 3082.6071819295785
+    },
+    {
+      "rule": {
+        "order": "share",
+        "scope": "all",
+        "reserve": 100,
+        "cap": 128
+      },
+      "good": 1739,
+      "sumFirst": 134341749,
+      "duration": 45558648,
+      "stalled": 0,
+      "slow": 1333,
+      "p95First": 99.41832291666667,
+      "p95Gap": 1.6981354166666667,
+      "throughput": 3058.2119118196833
+    }
+  ],
+  "finalists": [
+    {
+      "rule": {
+        "order": "short",
+        "scope": "eligible",
+        "reserve": 0,
+        "cap": 256
+      },
+      "good": 2929,
+      "sumFirst": 216500103,
+      "duration": 74932818,
+      "stalled": 1092,
+      "slow": 2191,
+      "p95First": 93.3727625,
+      "p95Gap": 2.03234375,
+      "throughput": 3098.8958669617896
+    },
+    {
+      "rule": {
+        "order": "short",
+        "scope": "all",
+        "reserve": 0,
+        "cap": 256
+      },
+      "good": 2918,
+      "sumFirst": 226859974,
+      "duration": 75815820,
+      "stalled": 0,
+      "slow": 2202,
+      "p95First": 98.74464375000001,
+      "p95Gap": 1.7980125,
+      "throughput": 3062.804042744641
+    },
+    {
+      "rule": {
+        "order": "short",
+        "scope": "eligible",
+        "reserve": 0,
+        "cap": 128
+      },
+      "good": 2907,
+      "sumFirst": 223683129,
+      "duration": 75458414,
+      "stalled": 1150,
+      "slow": 2213,
+      "p95First": 96.57403125,
+      "p95Gap": 1.92815625,
+      "throughput": 3077.310901339644
+    },
+    {
+      "rule": {
+        "order": "short",
+        "scope": "all",
+        "reserve": 0,
+        "cap": 128
+      },
+      "good": 2903,
+      "sumFirst": 229060761,
+      "duration": 75910302,
+      "stalled": 0,
+      "slow": 2217,
+      "p95First": 99.38295625,
+      "p95Gap": 1.7980562500000001,
+      "throughput": 3058.9919139038598
+    },
+    {
+      "rule": {
+        "order": "fifo",
+        "scope": "eligible",
+        "reserve": 0,
+        "cap": 256
+      },
+      "good": 2888,
+      "sumFirst": 220737981,
+      "duration": 74986772,
+      "stalled": 1067,
+      "slow": 2232,
+      "p95First": 93.5714875,
+      "p95Gap": 2.02119375,
+      "throughput": 3096.666169334506
+    },
+    {
+      "rule": {
+        "order": "fifo",
+        "scope": "all",
+        "reserve": 0,
+        "cap": 256
+      },
+      "good": 2875,
+      "sumFirst": 232278009,
+      "duration": 75877908,
+      "stalled": 0,
+      "slow": 2245,
+      "p95First": 98.52239375,
+      "p95Gap": 1.79771875,
+      "throughput": 3060.2978669364475
+    },
+    {
+      "rule": {
+        "order": "aging",
+        "scope": "eligible",
+        "reserve": 0,
+        "cap": 256
+      },
+      "good": 2867,
+      "sumFirst": 219104809,
+      "duration": 74982734,
+      "stalled": 1068,
+      "slow": 2253,
+      "p95First": 93.73705,
+      "p95Gap": 2.0332625,
+      "throughput": 3096.8329322321056
+    },
+    {
+      "rule": {
+        "order": "short",
+        "scope": "eligible",
+        "reserve": 100,
+        "cap": 256
+      },
+      "good": 2867,
+      "sumFirst": 221330232,
+      "duration": 75161422,
+      "stalled": 1136,
+      "slow": 2253,
+      "p95First": 95.30585,
+      "p95Gap": 1.96815625,
+      "throughput": 3089.4705531249797
+    }
+  ],
+  "controls": [
+    {
+      "rule": {
+        "order": "short",
+        "cap": 48
+      },
+      "good": 2554,
+      "sumFirst": 280635347,
+      "duration": 78679469,
+      "stalled": 0,
+      "slow": 2566,
+      "p95First": 118.58924375,
+      "p95Gap": 1.5853187499999999,
+      "throughput": 2951.3290182474416
+    },
+    {
+      "rule": {
+        "order": "aging",
+        "cap": 48
+      },
+      "good": 2409,
+      "sumFirst": 292175998,
+      "duration": 78955951,
+      "stalled": 0,
+      "slow": 2711,
+      "p95First": 119.839,
+      "p95Gap": 1.57575,
+      "throughput": 2940.9942766695317
+    },
+    {
+      "rule": {
+        "order": "fifo",
+        "cap": 48
+      },
+      "good": 2400,
+      "sumFirst": 295536624,
+      "duration": 78960957,
+      "stalled": 0,
+      "slow": 2720,
+      "p95First": 119.55219375,
+      "p95Gap": 1.5741875,
+      "throughput": 2940.807822276014
+    },
+    {
+      "rule": {
+        "order": "share",
+        "cap": 48
+      },
+      "good": 2303,
+      "sumFirst": 309395864,
+      "duration": 79906317,
+      "stalled": 0,
+      "slow": 2817,
+      "p95First": 126.76795625,
+      "p95Gap": 1.57449375,
+      "throughput": 2906.015553188367
+    },
+    {
+      "rule": {
+        "order": "fifo",
+        "cap": 64
+      },
+      "good": 2255,
+      "sumFirst": 261867093,
+      "duration": 77264925,
+      "stalled": 748,
+      "slow": 2466,
+      "p95First": 107.84993125,
+      "p95Gap": 1.7096125,
+      "throughput": 3005.3611001369636
+    },
+    {
+      "rule": {
+        "order": "aging",
+        "cap": 64
+      },
+      "good": 2213,
+      "sumFirst": 259133657,
+      "duration": 77270969,
+      "stalled": 773,
+      "slow": 2466,
+      "p95First": 108.21735625,
+      "p95Gap": 1.713125,
+      "throughput": 3005.1260260499644
+    },
+    {
+      "rule": {
+        "order": "short",
+        "cap": 64
+      },
+      "good": 2212,
+      "sumFirst": 251788938,
+      "duration": 77090345,
+      "stalled": 919,
+      "slow": 2370,
+      "p95First": 107.38658749999999,
+      "p95Gap": 1.7211125,
+      "throughput": 3012.1670878499767
+    },
+    {
+      "rule": {
+        "order": "short",
+        "cap": 32
+      },
+      "good": 2201,
+      "sumFirst": 347707825,
+      "duration": 82459274,
+      "stalled": 0,
+      "slow": 2919,
+      "p95First": 147.01467499999998,
+      "p95Gap": 1.44184375,
+      "throughput": 2816.0446816449053
+    },
+    {
+      "rule": {
+        "order": "share",
+        "cap": 64
+      },
+      "good": 2177,
+      "sumFirst": 269725847,
+      "duration": 77840021,
+      "stalled": 750,
+      "slow": 2572,
+      "p95First": 112.16796249999999,
+      "p95Gap": 1.70995,
+      "throughput": 2983.1569546981495
+    },
+    {
+      "rule": {
+        "order": "aging",
+        "cap": 32
+      },
+      "good": 1914,
+      "sumFirst": 368236873,
+      "duration": 82848694,
+      "stalled": 0,
+      "slow": 3206,
+      "p95First": 145.92304375,
+      "p95Gap": 1.4336875,
+      "throughput": 2802.8082132471513
+    },
+    {
+      "rule": {
+        "order": "fifo",
+        "cap": 32
+      },
+      "good": 1871,
+      "sumFirst": 372461331,
+      "duration": 82878398,
+      "stalled": 0,
+      "slow": 3249,
+      "p95First": 145.56176250000001,
+      "p95Gap": 1.4337875,
+      "throughput": 2801.8036738596224
+    },
+    {
+      "rule": {
+        "order": "share",
+        "cap": 32
+      },
+      "good": 1828,
+      "sumFirst": 397914410,
+      "duration": 84630768,
+      "stalled": 0,
+      "slow": 3292,
+      "p95First": 159.7857625,
+      "p95Gap": 1.4341625,
+      "throughput": 2743.789350936766
+    },
+    {
+      "rule": {
+        "order": "short",
+        "cap": 16
+      },
+      "good": 1428,
+      "sumFirst": 609852761,
+      "duration": 98513172,
+      "stalled": 0,
+      "slow": 3692,
+      "p95First": 263.604375,
+      "p95Gap": 1.26105625,
+      "throughput": 2357.136566468492
+    },
+    {
+      "rule": {
+        "order": "fifo",
+        "cap": 80
+      },
+      "good": 1314,
+      "sumFirst": 243358944,
+      "duration": 76346421,
+      "stalled": 2774,
+      "slow": 2328,
+      "p95First": 101.4749125,
+      "p95Gap": 1.843225,
+      "throughput": 3041.517820462075
+    },
+    {
+      "rule": {
+        "order": "share",
+        "cap": 80
+      },
+      "good": 1258,
+      "sumFirst": 248916660,
+      "duration": 76746855,
+      "stalled": 2840,
+      "slow": 2404,
+      "p95First": 104.50984375,
+      "p95Gap": 1.84426875,
+      "throughput": 3025.6484125636157
+    },
+    {
+      "rule": {
+        "order": "aging",
+        "cap": 80
+      },
+      "good": 1239,
+      "sumFirst": 240592627,
+      "duration": 76339801,
+      "stalled": 2856,
+      "slow": 2332,
+      "p95First": 101.58810000000001,
+      "p95Gap": 1.84653125,
+      "throughput": 3041.781573415419
+    },
+    {
+      "rule": {
+        "order": "short",
+        "cap": 80
+      },
+      "good": 1226,
+      "sumFirst": 235122813,
+      "duration": 76187361,
+      "stalled": 2998,
+      "slow": 2260,
+      "p95First": 100.884575,
+      "p95Gap": 1.854825,
+      "throughput": 3047.867742787416
+    },
+    {
+      "rule": {
+        "order": "share",
+        "cap": 16
+      },
+      "good": 932,
+      "sumFirst": 752843598,
+      "duration": 104263450,
+      "stalled": 0,
+      "slow": 4188,
+      "p95First": 290.57819374999997,
+      "p95Gap": 1.272225,
+      "throughput": 2227.137122356876
+    },
+    {
+      "rule": {
+        "order": "fifo",
+        "cap": 96
+      },
+      "good": 929,
+      "sumFirst": 231365319,
+      "duration": 75738091,
+      "stalled": 3551,
+      "slow": 2241,
+      "p95First": 97.35067500000001,
+      "p95Gap": 1.97578125,
+      "throughput": 3065.947357981336
+    },
+    {
+      "rule": {
+        "order": "fifo",
+        "cap": 256
+      },
+      "good": 923,
+      "sumFirst": 197954896,
+      "duration": 74028703,
+      "stalled": 3566,
+      "slow": 1981,
+      "p95First": 86.3218125,
+      "p95Gap": 2.7401625,
+      "throughput": 3136.7427847547187
+    },
+    {
+      "rule": {
+        "order": "share",
+        "cap": 256
+      },
+      "good": 909,
+      "sumFirst": 199391451,
+      "duration": 74105571,
+      "stalled": 3610,
+      "slow": 2003,
+      "p95First": 86.97278125,
+      "p95Gap": 2.7003625,
+      "throughput": 3133.489113794157
+    },
+    {
+      "rule": {
+        "order": "aging",
+        "cap": 16
+      },
+      "good": 908,
+      "sumFirst": 679854559,
+      "duration": 99761384,
+      "stalled": 0,
+      "slow": 4212,
+      "p95First": 253.25557500000002,
+      "p95Gap": 1.26415,
+      "throughput": 2327.6441313203914
+    },
+    {
+      "rule": {
+        "order": "share",
+        "cap": 96
+      },
+      "good": 902,
+      "sumFirst": 235640471,
+      "duration": 76022699,
+      "stalled": 3612,
+      "slow": 2300,
+      "p95First": 99.66260625,
+      "p95Gap": 1.9764437499999998,
+      "throughput": 3054.469297387087
+    },
+    {
+      "rule": {
+        "order": "aging",
+        "cap": 256
+      },
+      "good": 899,
+      "sumFirst": 197228117,
+      "duration": 74015803,
+      "stalled": 3597,
+      "slow": 1980,
+      "p95First": 86.31728125,
+      "p95Gap": 2.76310625,
+      "throughput": 3137.2894785725694
+    },
+    {
+      "rule": {
+        "order": "short",
+        "cap": 256
+      },
+      "good": 894,
+      "sumFirst": 196044288,
+      "duration": 73990773,
+      "stalled": 3652,
+      "slow": 1976,
+      "p95First": 86.2056,
+      "p95Gap": 2.7708625000000002,
+      "throughput": 3138.3507778733438
+    },
+    {
+      "rule": {
+        "order": "fifo",
+        "cap": 192
+      },
+      "good": 863,
+      "sumFirst": 204274418,
+      "duration": 74359629,
+      "stalled": 3622,
+      "slow": 2032,
+      "p95First": 88.43905000000001,
+      "p95Gap": 2.6315500000000003,
+      "throughput": 3122.7831973179964
+    },
+    {
+      "rule": {
+        "order": "aging",
+        "cap": 96
+      },
+      "good": 858,
+      "sumFirst": 229101657,
+      "duration": 75737127,
+      "stalled": 3622,
+      "slow": 2243,
+      "p95First": 97.52681875,
+      "p95Gap": 1.979025,
+      "throughput": 3065.9863820818023
+    },
+    {
+      "rule": {
+        "order": "share",
+        "cap": 192
+      },
+      "good": 853,
+      "sumFirst": 205979294,
+      "duration": 74468999,
+      "stalled": 3661,
+      "slow": 2041,
+      "p95First": 89.43471875,
+      "p95Gap": 2.5977062500000003,
+      "throughput": 3118.196875454174
+    },
+    {
+      "rule": {
+        "order": "short",
+        "cap": 96
+      },
+      "good": 849,
+      "sumFirst": 224357355,
+      "duration": 75628011,
+      "stalled": 3741,
+      "slow": 2183,
+      "p95First": 96.93023124999999,
+      "p95Gap": 1.98926875,
+      "throughput": 3070.4099834120984
+    },
+    {
+      "rule": {
+        "order": "fifo",
+        "cap": 16
+      },
+      "good": 838,
+      "sumFirst": 682392326,
+      "duration": 99716852,
+      "stalled": 0,
+      "slow": 4282,
+      "p95First": 252.91385625,
+      "p95Gap": 1.2663125,
+      "throughput": 2328.6836210994707
+    },
+    {
+      "rule": {
+        "order": "aging",
+        "cap": 192
+      },
+      "good": 835,
+      "sumFirst": 203155868,
+      "duration": 74338665,
+      "stalled": 3657,
+      "slow": 2031,
+      "p95First": 88.35605,
+      "p95Gap": 2.64215,
+      "throughput": 3123.663843035115
+    },
+    {
+      "rule": {
+        "order": "short",
+        "cap": 192
+      },
+      "good": 828,
+      "sumFirst": 201340654,
+      "duration": 74312427,
+      "stalled": 3746,
+      "slow": 2016,
+      "p95First": 88.1142875,
+      "p95Gap": 2.64905625,
+      "throughput": 3124.766736524431
+    },
+    {
+      "rule": {
+        "order": "fifo",
+        "cap": 112
+      },
+      "good": 793,
+      "sumFirst": 223336845,
+      "duration": 75334153,
+      "stalled": 3697,
+      "slow": 2166,
+      "p95First": 94.7044875,
+      "p95Gap": 2.1042062500000003,
+      "throughput": 3082.3868159770773
+    },
+    {
+      "rule": {
+        "order": "fifo",
+        "cap": 128
+      },
+      "good": 787,
+      "sumFirst": 217393405,
+      "duration": 75031452,
+      "stalled": 3704,
+      "slow": 2117,
+      "p95First": 92.88874374999999,
+      "p95Gap": 2.229325,
+      "throughput": 3094.8221553809194
+    },
+    {
+      "rule": {
+        "order": "share",
+        "cap": 112
+      },
+      "good": 775,
+      "sumFirst": 226934143,
+      "duration": 75578951,
+      "stalled": 3746,
+      "slow": 2221,
+      "p95First": 96.6899375,
+      "p95Gap": 2.1069,
+      "throughput": 3072.4030557132237
+    },
+    {
+      "rule": {
+        "order": "share",
+        "cap": 128
+      },
+      "good": 773,
+      "sumFirst": 220221612,
+      "duration": 75227754,
+      "stalled": 3748,
+      "slow": 2166,
+      "p95First": 94.32123125,
+      "p95Gap": 2.2271375,
+      "throughput": 3086.7464154253494
+    },
+    {
+      "rule": {
+        "order": "aging",
+        "cap": 112
+      },
+      "good": 729,
+      "sumFirst": 221289379,
+      "duration": 75321509,
+      "stalled": 3761,
+      "slow": 2176,
+      "p95First": 94.78026875,
+      "p95Gap": 2.10860625,
+      "throughput": 3082.9042471785847
+    },
+    {
+      "rule": {
+        "order": "aging",
+        "cap": 128
+      },
+      "good": 728,
+      "sumFirst": 215669975,
+      "duration": 75021566,
+      "stalled": 3762,
+      "slow": 2124,
+      "p95First": 92.934875,
+      "p95Gap": 2.234525,
+      "throughput": 3095.229976937565
+    },
+    {
+      "rule": {
+        "order": "short",
+        "cap": 128
+      },
+      "good": 721,
+      "sumFirst": 212293955,
+      "duration": 74943168,
+      "stalled": 3877,
+      "slow": 2101,
+      "p95First": 92.48076875000001,
+      "p95Gap": 2.24350625,
+      "throughput": 3098.4678950321395
+    },
+    {
+      "rule": {
+        "order": "short",
+        "cap": 112
+      },
+      "good": 711,
+      "sumFirst": 217316560,
+      "duration": 75245283,
+      "stalled": 3883,
+      "slow": 2134,
+      "p95First": 94.0822375,
+      "p95Gap": 2.11828125,
+      "throughput": 3086.0273327698164
+    }
+  ]
+}
