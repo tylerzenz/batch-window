@@ -1,0 +1,54 @@
+name: Check Website
+
+on:
+  push:
+  pull_request:
+  workflow_call:
+    inputs:
+      origin:
+        type: string
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: Simulation and browser checks
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      SITE_ORIGIN: ${{ inputs.origin || 'https://batch-window.test.workers.dev' }}
+      WRANGLER_SEND_METRICS: 'false'
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Test the models and verify the website files
+        run: |
+          sh publication/ci.sh
+          git diff --exit-code -- index.html
+      - name: Exercise the release offline in Chrome
+        run: |
+          npm install --prefix "$RUNNER_TEMP/browser" --no-audit --no-fund --ignore-scripts --no-package-lock playwright-core@1.62.1
+          NODE_PATH="$RUNNER_TEMP/browser/node_modules" node publication/check.cjs --release
+      - name: Validate the Workers static assets configuration
+        run: npx --yes wrangler@4.173.1 deploy --dry-run --config wrangler.jsonc
+      - name: Reproduce all benchmark results before publication
+        if: github.event_name == 'workflow_dispatch' && inputs.origin != ''
+        run: sh lab.sh verify
+      - name: Save the tested files for the release job
+        if: github.event_name == 'workflow_dispatch' && inputs.origin != ''
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: batch-window-${{ github.sha }}
+          overwrite: true
+          path: |
+            dist/
+            wrangler.jsonc
+          if-no-files-found: error
+          retention-days: 1

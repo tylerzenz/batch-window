@@ -1,0 +1,3 @@
+* text=auto eol=lf
+original/Batch_Window_Experiment.html -text
+*.png binary

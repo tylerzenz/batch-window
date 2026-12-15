@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Batch Window — Inference lab</title>
+<link rel="icon" href="data:,">
+<!--CSS-->
+</head>
+<body>
+<header><div class="wrap top">
+  <div class="brand"><svg width="32" height="29" viewBox="0 0 32 29" aria-hidden="true" fill="currentColor"><path d="M1 26 9 3h6L7 26zM10 26l8-23h6l-8 23zM19 26l8-23h5l-8 23z"/></svg>Batch Window</div>
+  <nav aria-label="Lab sections">
+    <button data-page="replay" class="active"><i data-icon="activity"></i>Replay</button>
+    <button data-page="bench"><i data-icon="chart"></i>Benchmarks</button>
+    <button data-page="tokens"><i data-icon="cpu"></i>Token lab</button>
+    <button data-page="findings"><i data-icon="book"></i>Findings</button>
+  </nav>
+  <div class="tools"><span class="status"><b></b>Local simulation</span><button class="iconbtn" id="help" aria-label="How it works" title="How it works"><i data-icon="help"></i></button></div>
+</div></header>
+<main class="wrap">
+<section id="replay">
+  <div class="heading">
+    <div><h1>Scheduler replay</h1><div class="context" id="context"></div></div>
+    <div class="tools">
+      <button class="btn" id="examples"><i data-icon="layers"></i>Load example<i data-icon="down"></i></button>
+      <button class="btn" id="export"><i data-icon="download"></i>Export trace</button>
+    </div>
+  </div>
+  <div class="layout">
+    <div class="panel viewer" id="viewer">
+      <div class="bar chartbar">
+        <h2>Request latency</h2>
+        <div class="legend" id="legend"></div>
+        <button class="iconbtn" id="expand" title="Toggle expanded chart" aria-label="Expand chart"><i data-icon="expand"></i></button>
+      </div>
+      <div id="latency" class="graph" role="img" aria-label="Latency by request in milliseconds"></div>
+      <div class="separator"></div>
+      <div class="bar timebar"><h2>Batch timeline</h2><span id="timeInfo" class="mono"></span></div>
+      <div id="timeline" role="img" aria-label="Timeline of dispatched batches"></div>
+      <div id="playback" class="playback">
+        <button id="play" class="play" aria-label="Play simulation" title="Play or pause (Space)"><i data-icon="play"></i></button>
+        <button id="restart" class="iconbtn" aria-label="Restart" title="Restart"><i data-icon="restart"></i></button>
+        <button id="step" class="iconbtn" aria-label="Next event" title="Next event"><i data-icon="step"></i></button>
+        <input id="progress" type="range" min="0" max="1" value="0" aria-label="Simulation time">
+        <span class="mono" id="clock"></span>
+        <select aria-label="Playback speed" id="speed"><option value=".25">0.25×</option><option value=".5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option><option value="4">4×</option></select>
+      </div>
+      <div id="machines" hidden></div>
+    </div>
+    <aside class="panel controls">
+      <div class="bar"><h2><i data-icon="sliders"></i>Configuration</h2><button class="textbtn" id="reset"><i data-icon="restart"></i>Reset</button></div>
+      <label>Workload<select id="kind"></select></label>
+      <label id="customField" hidden>Arrival times in ms<textarea id="custom" rows="3" spellcheck="false" placeholder="0, 0, 1, 5"></textarea><span id="error" role="alert"></span></label>
+      <div class="pair" id="seedRow">
+        <label>Seed<span class="field"><input id="seed" type="number" min="0" max="4294967295" required><button class="iconbtn" title="Random seed" aria-label="Random seed" id="shuffle" type="button"><i data-icon="dice"></i></button></span></label>
+        <label>Requests<select id="length"><option>12</option><option>24</option><option selected>48</option><option>96</option><option>192</option></select></label>
+      </div>
+      <div class="separator"></div>
+      <div class="policyrow"><label for="primary">Scheduler A</label><button data-about="primary" class="more" aria-label="About scheduler A"><i data-icon="info"></i></button></div>
+      <div class="policyselect a"><select id="primary"></select></div>
+      <div class="policyrow"><label for="secondary">Scheduler B</label><button data-about="secondary" class="more" aria-label="About scheduler B"><i data-icon="info"></i></button></div>
+      <div class="policyselect b"><select id="secondary"></select></div>
+      <div class="pair" id="tuning" hidden><label>Batch cap<input id="cap" type="number" min="1" max="8" value="5"></label><label>Wait (ms)<input id="wait" type="number" min="0" max="45" value="1"></label></div>
+      <div class="separator"></div>
+      <label class="slider"><span>Deadline <output id="dvalue"></output></span><input id="deadline" type="range" min="16" max="64" value="32"></label>
+    </aside>
+  </div>
+  <div class="panel summary">
+    <div class="bar"><h2>Trace results</h2><span id="verdict" class="tag"></span><span class="push subtle" id="lower"></span></div>
+    <div id="metrics"></div>
+  </div>
+  <div class="panel audit">
+    <div class="bar"><h2>Decision log</h2><span class="subtle push">Retrospective analysis</span><button class="more" id="explainLog" aria-label="How to read the log"><i data-icon="info"></i></button></div>
+    <div class="bar"><div class="switch" id="logue"><button data-side="0"></button><button data-side="1" class="active"></button></div><label class="check"><input type="checkbox" id="onlyloss">Only costly decisions</label></div>
+    <div id="journal" class="scrolltable"></div>
+  </div>
+</section>
+<section id="bench" hidden></section>
+<section id="tokens" hidden></section>
+<section id="findings" hidden></section>
+<footer><span>Batch Window &nbsp; / &nbsp; Inference systems lab</span><span>Simulated data only &nbsp;·&nbsp; <a href="original/Batch_Window_Experiment.html" target="_blank" rel="noopener">Original experiment ↗</a></span></footer>
+</main>
+<dialog id="modal"><div class="bar"><h2 id="modalTitle"></h2><button class="iconbtn" id="close" aria-label="Close"><i data-icon="x"></i></button></div><div id="body"></div></dialog>
+<div id="tip" role="tooltip" hidden></div>
+<!--JS-->
+</body></html>

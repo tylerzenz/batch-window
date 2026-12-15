@@ -1,0 +1,14 @@
+.DS_Store
+build/
+__pycache__/
+*.pyc
+node_modules/
+.wrangler/
+.env
+.env.*
+.dev.vars
+.dev.vars.*
+dist/
+cloudflare-preview-*/
+batch-window.zip
+releases/

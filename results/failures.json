@@ -1,0 +1,1660 @@
+{
+  "300229": {
+    "full": {
+      "a": [
+        0,
+        3,
+        10,
+        12,
+        20,
+        25,
+        28,
+        34,
+        38,
+        46,
+        48,
+        50,
+        55,
+        59,
+        63,
+        68,
+        74,
+        77,
+        80,
+        86,
+        92,
+        100,
+        104,
+        112,
+        118,
+        121,
+        129,
+        134,
+        138,
+        142,
+        146,
+        153,
+        155,
+        157,
+        161,
+        168,
+        176,
+        179,
+        184,
+        187,
+        194,
+        196,
+        199,
+        205,
+        213,
+        218,
+        223,
+        228
+      ],
+      "minimum": 11,
+      "five": {
+        "late": 12,
+        "batches": [
+          [
+            0,
+            1
+          ],
+          [
+            11,
+            2
+          ],
+          [
+            25,
+            3
+          ],
+          [
+            42,
+            3
+          ],
+          [
+            59,
+            5
+          ],
+          [
+            82,
+            5
+          ],
+          [
+            105,
+            4
+          ],
+          [
+            125,
+            3
+          ],
+          [
+            142,
+            4
+          ],
+          [
+            162,
+            5
+          ],
+          [
+            185,
+            4
+          ],
+          [
+            205,
+            5
+          ],
+          [
+            228,
+            4
+          ]
+        ],
+        "lost": [
+          {
+            "now": 228,
+            "head": 44,
+            "size": 4,
+            "depth": 4,
+            "reason": "Wait budget spent",
+            "end": 248,
+            "lost": 1,
+            "bound": 12
+          }
+        ]
+      },
+      "pack": {
+        "late": 20,
+        "batches": [
+          [
+            0,
+            1
+          ],
+          [
+            11,
+            2
+          ],
+          [
+            25,
+            3
+          ],
+          [
+            42,
+            3
+          ],
+          [
+            59,
+            4
+          ],
+          [
+            79,
+            5
+          ],
+          [
+            102,
+            4
+          ],
+          [
+            122,
+            2
+          ],
+          [
+            136,
+            3
+          ],
+          [
+            153,
+            4
+          ],
+          [
+            173,
+            5
+          ],
+          [
+            196,
+            6
+          ],
+          [
+            222,
+            4
+          ],
+          [
+            242,
+            2
+          ]
+        ],
+        "lost": [
+          {
+            "now": 59,
+            "head": 9,
+            "size": 4,
+            "depth": 5,
+            "reason": "Fewest misses in the visible queue, then fewest batches",
+            "end": 79,
+            "lost": 1,
+            "bound": 12
+          },
+          {
+            "now": 122,
+            "head": 22,
+            "size": 2,
+            "depth": 4,
+            "reason": "Fewest misses in the visible queue, then fewest batches",
+            "end": 136,
+            "lost": 4,
+            "bound": 16
+          },
+          {
+            "now": 136,
+            "head": 24,
+            "size": 3,
+            "depth": 4,
+            "reason": "Fewest misses in the visible queue, then fewest batches",
+            "end": 153,
+            "lost": 1,
+            "bound": 17
+          },
+          {
+            "now": 153,
+            "head": 27,
+            "size": 4,
+            "depth": 5,
+            "reason": "Fewest misses in the visible queue, then fewest batches",
+            "end": 173,
+            "lost": 3,
+            "bound": 20
+          }
+        ]
+      },
+      "hybrid": {
+        "late": 20,
+        "batches": [
+          [
+            0,
+            1
+          ],
+          [
+            11,
+            2
+          ],
+          [
+            25,
+            3
+          ],
+          [
+            42,
+            3
+          ],
+          [
+            59,
+            4
+          ],
+          [
+            79,
+            5
+          ],
+          [
+            102,
+            4
+          ],
+          [
+            122,
+            2
+          ],
+          [
+            136,
+            3
+          ],
+          [
+            153,
+            4
+          ],
+          [
+            173,
+            5
+          ],
+          [
+            196,
+            6
+          ],
+          [
+            222,
+            4
+          ],
+          [
+            242,
+            2
+          ]
+        ],
+        "lost": [
+          {
+            "now": 59,
+            "head": 9,
+            "size": 4,
+            "depth": 5,
+            "reason": "Fewest misses in the visible queue, then fewest batches",
+            "end": 79,
+            "lost": 1,
+            "bound": 12
+          },
+          {
+            "now": 122,
+            "head": 22,
+            "size": 2,
+            "depth": 4,
+            "reason": "Fewest misses in the visible queue, then fewest batches",
+            "end": 136,
+            "lost": 4,
+            "bound": 16
+          },
+          {
+            "now": 136,
+            "head": 24,
+            "size": 3,
+            "depth": 4,
+            "reason": "Fewest misses in the visible queue, then fewest batches",
+            "end": 153,
+            "lost": 1,
+            "bound": 17
+          },
+          {
+            "now": 153,
+            "head": 27,
+            "size": 4,
+            "depth": 5,
+            "reason": "Fewest misses in the visible queue, then fewest batches",
+            "end": 173,
+            "lost": 3,
+            "bound": 20
+          }
+        ]
+      }
+    },
+    "reduced": {
+      "a": [
+        0,
+        6,
+        10,
+        18,
+        20,
+        22,
+        27,
+        31,
+        35,
+        40,
+        46,
+        49,
+        58,
+        64,
+        72,
+        76,
+        84,
+        90,
+        93,
+        118,
+        125,
+        127,
+        129,
+        133,
+        140,
+        151,
+        156,
+        159,
+        166,
+        168,
+        171,
+        177,
+        190,
+        195,
+        200
+      ],
+      "minimum": 2,
+      "five": {
+        "late": 2,
+        "batches": [
+          [
+            0,
+            1
+          ],
+          [
+            11,
+            2
+          ],
+          [
+            25,
+            3
+          ],
+          [
+            42,
+            4
+          ],
+          [
+            62,
+            3
+          ],
+          [
+            79,
+            3
+          ],
+          [
+            96,
+            3
+          ],
+          [
+            118,
+            1
+          ],
+          [
+            129,
+            3
+          ],
+          [
+            146,
+            2
+          ],
+          [
+            160,
+            3
+          ],
+          [
+            177,
+            4
+          ],
+          [
+            197,
+            2
+          ],
+          [
+            211,
+            1
+          ]
+        ],
+        "lost": []
+      },
+      "pack": {
+        "late": 3,
+        "batches": [
+          [
+            0,
+            1
+          ],
+          [
+            11,
+            2
+          ],
+          [
+            25,
+            3
+          ],
+          [
+            42,
+            3
+          ],
+          [
+            59,
+            3
+          ],
+          [
+            76,
+            2
+          ],
+          [
+            90,
+            3
+          ],
+          [
+            107,
+            2
+          ],
+          [
+            121,
+            1
+          ],
+          [
+            132,
+            3
+          ],
+          [
+            149,
+            2
+          ],
+          [
+            163,
+            3
+          ],
+          [
+            180,
+            3
+          ],
+          [
+            197,
+            1
+          ],
+          [
+            208,
+            3
+          ]
+        ],
+        "lost": [
+          {
+            "now": 132,
+            "head": 20,
+            "size": 3,
+            "depth": 3,
+            "reason": "Whole queue fits before the first deadline",
+            "end": 149,
+            "lost": 1,
+            "bound": 3
+          }
+        ]
+      },
+      "hybrid": {
+        "late": 3,
+        "batches": [
+          [
+            0,
+            1
+          ],
+          [
+            11,
+            2
+          ],
+          [
+            25,
+            3
+          ],
+          [
+            42,
+            3
+          ],
+          [
+            59,
+            3
+          ],
+          [
+            76,
+            2
+          ],
+          [
+            90,
+            3
+          ],
+          [
+            107,
+            2
+          ],
+          [
+            121,
+            1
+          ],
+          [
+            132,
+            3
+          ],
+          [
+            149,
+            2
+          ],
+          [
+            163,
+            3
+          ],
+          [
+            180,
+            3
+          ],
+          [
+            197,
+            1
+          ],
+          [
+            208,
+            3
+          ]
+        ],
+        "lost": [
+          {
+            "now": 132,
+            "head": 20,
+            "size": 3,
+            "depth": 3,
+            "reason": "Learned dispatch from queue ages and recent gaps",
+            "end": 149,
+            "lost": 1,
+            "bound": 3
+          }
+        ]
+      }
+    }
+  },
+  "401164": {
+    "full": {
+      "a": [
+        0,
+        0,
+        3,
+        4,
+        9,
+        10,
+        14,
+        17,
+        20,
+        32,
+        34,
+        35,
+        45,
+        51,
+        54,
+        58,
+        60,
+        61,
+        75,
+        78,
+        95,
+        112,
+        112,
+        124,
+        125,
+        126,
+        137,
+        140,
+        141,
+        143,
+        150,
+        153,
+        154,
+        156,
+        161,
+        171,
+        174,
+        180,
+        184,
+        185,
+        196,
+        201,
+        221,
+        223,
+        230,
+        235,
+        250,
+        252
+      ],
+      "minimum": 10,
+      "five": {
+        "late": 10,
+        "batches": [
+          [
+            0,
+            2
+          ],
+          [
+            14,
+            5
+          ],
+          [
+            37,
+            5
+          ],
+          [
+            60,
+            5
+          ],
+          [
+            83,
+            3
+          ],
+          [
+            100,
+            1
+          ],
+          [
+            112,
+            2
+          ],
+          [
+            126,
+            3
+          ],
+          [
+            143,
+            4
+          ],
+          [
+            163,
+            5
+          ],
+          [
+            186,
+            5
+          ],
+          [
+            209,
+            2
+          ],
+          [
+            223,
+            2
+          ],
+          [
+            237,
+            2
+          ],
+          [
+            251,
+            1
+          ],
+          [
+            262,
+            1
+          ]
+        ],
+        "lost": []
+      },
+      "pack": {
+        "late": 16,
+        "batches": [
+          [
+            0,
+            2
+          ],
+          [
+            14,
+            4
+          ],
+          [
+            34,
+            5
+          ],
+          [
+            57,
+            4
+          ],
+          [
+            77,
+            2
+          ],
+          [
+            91,
+            3
+          ],
+          [
+            108,
+            1
+          ],
+          [
+            119,
+            2
+          ],
+          [
+            133,
+            3
+          ],
+          [
+            150,
+            4
+          ],
+          [
+            170,
+            5
+          ],
+          [
+            193,
+            5
+          ],
+          [
+            216,
+            2
+          ],
+          [
+            230,
+            3
+          ],
+          [
+            247,
+            1
+          ],
+          [
+            258,
+            2
+          ]
+        ],
+        "lost": [
+          {
+            "now": 34,
+            "head": 6,
+            "size": 5,
+            "depth": 5,
+            "reason": "Fewest misses in the visible queue, then fewest batches",
+            "end": 57,
+            "lost": 1,
+            "bound": 11
+          },
+          {
+            "now": 77,
+            "head": 15,
+            "size": 2,
+            "depth": 4,
+            "reason": "Fewest misses in the visible queue, then fewest batches",
+            "end": 91,
+            "lost": 2,
+            "bound": 13
+          },
+          {
+            "now": 108,
+            "head": 20,
+            "size": 1,
+            "depth": 1,
+            "reason": "Whole queue fits before the first deadline",
+            "end": 119,
+            "lost": 3,
+            "bound": 16
+          }
+        ]
+      },
+      "hybrid": {
+        "late": 21,
+        "batches": [
+          [
+            9,
+            5
+          ],
+          [
+            32,
+            4
+          ],
+          [
+            52,
+            5
+          ],
+          [
+            75,
+            3
+          ],
+          [
+            92,
+            3
+          ],
+          [
+            109,
+            1
+          ],
+          [
+            120,
+            1
+          ],
+          [
+            131,
+            4
+          ],
+          [
+            151,
+            4
+          ],
+          [
+            171,
+            6
+          ],
+          [
+            197,
+            4
+          ],
+          [
+            217,
+            2
+          ],
+          [
+            231,
+            3
+          ],
+          [
+            248,
+            1
+          ],
+          [
+            260,
+            2
+          ]
+        ],
+        "lost": [
+          {
+            "now": 4,
+            "head": 0,
+            "size": 0,
+            "depth": 4,
+            "reason": "Learned wait, reassess in 1 ms",
+            "end": 5,
+            "lost": 2,
+            "bound": 12
+          },
+          {
+            "now": 32,
+            "head": 5,
+            "size": 4,
+            "depth": 5,
+            "reason": "Fewest misses in the visible queue, then fewest batches",
+            "end": 52,
+            "lost": 2,
+            "bound": 14
+          },
+          {
+            "now": 52,
+            "head": 9,
+            "size": 5,
+            "depth": 5,
+            "reason": "Fewest misses in the visible queue, then fewest batches",
+            "end": 75,
+            "lost": 1,
+            "bound": 15
+          },
+          {
+            "now": 75,
+            "head": 14,
+            "size": 3,
+            "depth": 5,
+            "reason": "Fewest misses in the visible queue, then fewest batches",
+            "end": 92,
+            "lost": 1,
+            "bound": 16
+          },
+          {
+            "now": 109,
+            "head": 20,
+            "size": 1,
+            "depth": 1,
+            "reason": "Whole queue fits before the first deadline",
+            "end": 120,
+            "lost": 3,
+            "bound": 19
+          },
+          {
+            "now": 120,
+            "head": 21,
+            "size": 1,
+            "depth": 2,
+            "reason": "Learned dispatch from queue ages and recent gaps",
+            "end": 131,
+            "lost": 1,
+            "bound": 20
+          },
+          {
+            "now": 171,
+            "head": 30,
+            "size": 6,
+            "depth": 6,
+            "reason": "Fewest misses in the visible queue, then fewest batches",
+            "end": 197,
+            "lost": 1,
+            "bound": 21
+          }
+        ]
+      }
+    },
+    "reduced": {
+      "a": [
+        0,
+        1,
+        15,
+        16,
+        25,
+        28,
+        29,
+        36,
+        49,
+        59,
+        60,
+        71,
+        76
+      ],
+      "minimum": 0,
+      "five": {
+        "late": 0,
+        "batches": [
+          [
+            0,
+            1
+          ],
+          [
+            11,
+            1
+          ],
+          [
+            22,
+            2
+          ],
+          [
+            36,
+            4
+          ],
+          [
+            56,
+            1
+          ],
+          [
+            67,
+            2
+          ],
+          [
+            81,
+            2
+          ]
+        ],
+        "lost": []
+      },
+      "pack": {
+        "late": 0,
+        "batches": [
+          [
+            0,
+            1
+          ],
+          [
+            11,
+            1
+          ],
+          [
+            22,
+            2
+          ],
+          [
+            36,
+            4
+          ],
+          [
+            56,
+            1
+          ],
+          [
+            67,
+            2
+          ],
+          [
+            81,
+            2
+          ]
+        ],
+        "lost": []
+      },
+      "hybrid": {
+        "late": 1,
+        "batches": [
+          [
+            0,
+            1
+          ],
+          [
+            11,
+            1
+          ],
+          [
+            24,
+            2
+          ],
+          [
+            38,
+            3
+          ],
+          [
+            55,
+            1
+          ],
+          [
+            66,
+            2
+          ],
+          [
+            80,
+            3
+          ]
+        ],
+        "lost": [
+          {
+            "now": 24,
+            "head": 2,
+            "size": 2,
+            "depth": 2,
+            "reason": "Learned dispatch from queue ages and recent gaps",
+            "end": 38,
+            "lost": 1,
+            "bound": 1
+          }
+        ]
+      }
+    }
+  },
+  "501141": {
+    "full": {
+      "a": [
+        0,
+        3,
+        7,
+        33,
+        37,
+        40,
+        42,
+        48,
+        50,
+        57,
+        59,
+        69,
+        82,
+        89,
+        91,
+        93,
+        95,
+        152,
+        156,
+        159,
+        161,
+        166,
+        171,
+        176,
+        180,
+        183,
+        185,
+        196,
+        199,
+        203,
+        208,
+        212,
+        215,
+        226,
+        230,
+        233,
+        236,
+        250,
+        255,
+        262,
+        265,
+        268,
+        272,
+        287,
+        291,
+        293,
+        296,
+        299
+      ],
+      "minimum": 5,
+      "five": {
+        "late": 6,
+        "batches": [
+          [
+            0,
+            1
+          ],
+          [
+            11,
+            2
+          ],
+          [
+            33,
+            1
+          ],
+          [
+            44,
+            3
+          ],
+          [
+            61,
+            4
+          ],
+          [
+            81,
+            1
+          ],
+          [
+            92,
+            3
+          ],
+          [
+            109,
+            2
+          ],
+          [
+            152,
+            1
+          ],
+          [
+            163,
+            3
+          ],
+          [
+            180,
+            4
+          ],
+          [
+            200,
+            4
+          ],
+          [
+            220,
+            4
+          ],
+          [
+            240,
+            4
+          ],
+          [
+            260,
+            2
+          ],
+          [
+            274,
+            4
+          ],
+          [
+            294,
+            3
+          ],
+          [
+            311,
+            2
+          ]
+        ],
+        "lost": [
+          {
+            "now": 33,
+            "head": 3,
+            "size": 1,
+            "depth": 1,
+            "reason": "Wait budget spent",
+            "end": 44,
+            "lost": 1,
+            "bound": 6
+          }
+        ]
+      },
+      "pack": {
+        "late": 11,
+        "batches": [
+          [
+            0,
+            1
+          ],
+          [
+            11,
+            2
+          ],
+          [
+            33,
+            1
+          ],
+          [
+            44,
+            3
+          ],
+          [
+            61,
+            3
+          ],
+          [
+            78,
+            1
+          ],
+          [
+            89,
+            1
+          ],
+          [
+            100,
+            5
+          ],
+          [
+            152,
+            1
+          ],
+          [
+            163,
+            3
+          ],
+          [
+            180,
+            3
+          ],
+          [
+            197,
+            3
+          ],
+          [
+            214,
+            5
+          ],
+          [
+            237,
+            4
+          ],
+          [
+            257,
+            1
+          ],
+          [
+            268,
+            5
+          ],
+          [
+            291,
+            1
+          ],
+          [
+            302,
+            5
+          ]
+        ],
+        "lost": [
+          {
+            "now": 33,
+            "head": 3,
+            "size": 1,
+            "depth": 1,
+            "reason": "Whole queue fits before the first deadline",
+            "end": 44,
+            "lost": 1,
+            "bound": 6
+          },
+          {
+            "now": 89,
+            "head": 11,
+            "size": 1,
+            "depth": 3,
+            "reason": "Fewest misses in the visible queue, then fewest batches",
+            "end": 100,
+            "lost": 1,
+            "bound": 7
+          },
+          {
+            "now": 197,
+            "head": 24,
+            "size": 3,
+            "depth": 4,
+            "reason": "Fewest misses in the visible queue, then fewest batches",
+            "end": 214,
+            "lost": 1,
+            "bound": 8
+          },
+          {
+            "now": 257,
+            "head": 36,
+            "size": 1,
+            "depth": 3,
+            "reason": "Fewest misses in the visible queue, then fewest batches",
+            "end": 268,
+            "lost": 2,
+            "bound": 10
+          },
+          {
+            "now": 291,
+            "head": 42,
+            "size": 1,
+            "depth": 3,
+            "reason": "Fewest misses in the visible queue, then fewest batches",
+            "end": 302,
+            "lost": 1,
+            "bound": 11
+          }
+        ]
+      },
+      "hybrid": {
+        "late": 11,
+        "batches": [
+          [
+            0,
+            1
+          ],
+          [
+            12,
+            2
+          ],
+          [
+            33,
+            1
+          ],
+          [
+            44,
+            3
+          ],
+          [
+            61,
+            3
+          ],
+          [
+            78,
+            1
+          ],
+          [
+            89,
+            1
+          ],
+          [
+            100,
+            5
+          ],
+          [
+            152,
+            1
+          ],
+          [
+            163,
+            3
+          ],
+          [
+            180,
+            3
+          ],
+          [
+            197,
+            3
+          ],
+          [
+            214,
+            5
+          ],
+          [
+            237,
+            4
+          ],
+          [
+            257,
+            1
+          ],
+          [
+            268,
+            5
+          ],
+          [
+            291,
+            1
+          ],
+          [
+            302,
+            5
+          ]
+        ],
+        "lost": [
+          {
+            "now": 33,
+            "head": 3,
+            "size": 1,
+            "depth": 1,
+            "reason": "Learned dispatch from queue ages and recent gaps",
+            "end": 44,
+            "lost": 1,
+            "bound": 6
+          },
+          {
+            "now": 89,
+            "head": 11,
+            "size": 1,
+            "depth": 3,
+            "reason": "Fewest misses in the visible queue, then fewest batches",
+            "end": 100,
+            "lost": 1,
+            "bound": 7
+          },
+          {
+            "now": 197,
+            "head": 24,
+            "size": 3,
+            "depth": 4,
+            "reason": "Fewest misses in the visible queue, then fewest batches",
+            "end": 214,
+            "lost": 1,
+            "bound": 8
+          },
+          {
+            "now": 257,
+            "head": 36,
+            "size": 1,
+            "depth": 3,
+            "reason": "Fewest misses in the visible queue, then fewest batches",
+            "end": 268,
+            "lost": 2,
+            "bound": 10
+          },
+          {
+            "now": 291,
+            "head": 42,
+            "size": 1,
+            "depth": 3,
+            "reason": "Fewest misses in the visible queue, then fewest batches",
+            "end": 302,
+            "lost": 1,
+            "bound": 11
+          }
+        ]
+      }
+    },
+    "reduced": {
+      "a": [
+        0,
+        5,
+        10,
+        15,
+        19,
+        22,
+        24,
+        35,
+        38,
+        42,
+        47,
+        51,
+        54,
+        65,
+        69,
+        72,
+        75,
+        89,
+        94,
+        101,
+        104,
+        111
+      ],
+      "minimum": 1,
+      "five": {
+        "late": 1,
+        "batches": [
+          [
+            0,
+            1
+          ],
+          [
+            11,
+            2
+          ],
+          [
+            25,
+            4
+          ],
+          [
+            45,
+            3
+          ],
+          [
+            62,
+            3
+          ],
+          [
+            79,
+            4
+          ],
+          [
+            99,
+            2
+          ],
+          [
+            113,
+            3
+          ]
+        ],
+        "lost": []
+      },
+      "pack": {
+        "late": 2,
+        "batches": [
+          [
+            0,
+            1
+          ],
+          [
+            11,
+            2
+          ],
+          [
+            25,
+            4
+          ],
+          [
+            45,
+            3
+          ],
+          [
+            62,
+            3
+          ],
+          [
+            79,
+            3
+          ],
+          [
+            96,
+            1
+          ],
+          [
+            107,
+            3
+          ],
+          [
+            124,
+            2
+          ]
+        ],
+        "lost": [
+          {
+            "now": 96,
+            "head": 16,
+            "size": 1,
+            "depth": 3,
+            "reason": "Fewest misses in the visible queue, then fewest batches",
+            "end": 107,
+            "lost": 1,
+            "bound": 2
+          }
+        ]
+      },
+      "hybrid": {
+        "late": 2,
+        "batches": [
+          [
+            0,
+            1
+          ],
+          [
+            11,
+            2
+          ],
+          [
+            25,
+            4
+          ],
+          [
+            45,
+            3
+          ],
+          [
+            62,
+            3
+          ],
+          [
+            79,
+            3
+          ],
+          [
+            96,
+            1
+          ],
+          [
+            107,
+            3
+          ],
+          [
+            124,
+            2
+          ]
+        ],
+        "lost": [
+          {
+            "now": 96,
+            "head": 16,
+            "size": 1,
+            "depth": 3,
+            "reason": "Fewest misses in the visible queue, then fewest batches",
+            "end": 107,
+            "lost": 1,
+            "bound": 2
+          }
+        ]
+      }
+    }
+  },
+  "classic": {
+    "wait": 225,
+    "dispatch": 1940,
+    "matches": 1112
+  }
+}

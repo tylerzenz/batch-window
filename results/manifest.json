@@ -1,0 +1,95 @@
+{
+  "model": {
+    "setup": 8,
+    "unit": 3,
+    "cap": 8,
+    "deadline": 32
+  },
+  "hashes": {
+    "src/engine.mjs": "fa01ae1f23382128a74d70256ade1d2fd11d2939ca80b45adb2d785269344f16",
+    "src/workloads.mjs": "7bcf32d6d98e6a307b596cd8348cdf2eab6c7c8b40d5e3a5d04141f5da96bf9b",
+    "src/policies.mjs": "fc99407572b9291b5c6cd7f1a5c4b01992b1660445c685df08fff868d13d2a9c",
+    "src/trees.mjs": "99b2e8938f77fe9b066b2ab5a99d6e0ae3d6f2a58540d4c1f3a5a0bf6e0f7cf9",
+    "src/rollout.mjs": "84b1b10fc88c950e89b7d08b71f0c4aec0ff8e9a3bbccd49ba9a9bf7f1f9c311",
+    "src/catalog.mjs": "3c415b5f49883dee0d00dfc3d6448c3193a6611a56aceb05111c52bdaf39902f",
+    "src/oracle.mjs": "b90cce85b250bcab1fc576aa396729fa15a4bec17e9e81b3242ad160c858f0ba",
+    "src/metrics.mjs": "b06b977d53f30497a2e2cf5325c3090daffa1956d9f1fd5b2ea6468ae06467ce",
+    "research/protocol.md": "3ef7636089fddf5fdd1aa9c2385985972d3bdbb152db706f4d1f56a958a6278b",
+    "research/train.mjs": "11cf3413fb27505be895135ba5b9b32d097736b3efa3588d43f66b6e3b4198e3",
+    "research/rollout.mjs": "70511facf75bd89d8746e213754495a65b7df1e0df0951cb95b686640c9671f4",
+    "research/dev.mjs": "fca6b66b80ba05c138a9d6f5805077a92d10c35658154b48b37add77d7ece188",
+    "research/select.mjs": "2813d5311626095a8a66b5a32b88a46b1775ebf363ed18b1f2fff79391560fd6",
+    "research/benchmark.mjs": "40d4a5da1218f2f3ab066e21f42da1714d5cf00cca795c1722d803971e3d9a2f"
+  },
+  "suites": {
+    "classic": {
+      "name": "Original mix",
+      "first": 300000,
+      "count": 2048,
+      "kinds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "length": 48,
+      "info": "Fresh seeds from the four original generators."
+    },
+    "extended": {
+      "name": "New traffic",
+      "first": 400000,
+      "count": 2048,
+      "kinds": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "length": 48,
+      "info": "Fresh traces from the four additional training families."
+    },
+    "shift": {
+      "name": "Unseen families",
+      "first": 500000,
+      "count": 2048,
+      "kinds": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "length": 48,
+      "info": "All four traffic patterns were withheld from training and validation."
+    },
+    "long": {
+      "name": "Long traces",
+      "first": 600000,
+      "count": 512,
+      "kinds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "length": 192,
+      "info": "Four times the training length. New seeds from all eight development families."
+    },
+    "archive": {
+      "name": "Archive",
+      "first": 20000,
+      "count": 1024,
+      "kinds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "length": 48,
+      "info": "Previously published traces. This replay is a regression check."
+    }
+  }
+}
